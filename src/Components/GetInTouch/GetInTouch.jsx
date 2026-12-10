@@ -24,14 +24,14 @@ const GetInTouch = () => {
             data-aos="fade-right"
           >
             <a
-              href="https://www.linkedin.com/in/md-owais-athar-a16337a2/"
+              href="https://www.linkedin.com/in/owii-codes/"
               target="_blank"
               rel="noreferrer"
             >
               <FaLinkedin className="linkedin" />
             </a>
             <a
-              href="https://github.com/owii8247"
+              href="https://github.com/owii-codes"
               target="_blank"
               rel="noreferrer"
             >
