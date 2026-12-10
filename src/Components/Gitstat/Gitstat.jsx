@@ -6,7 +6,7 @@ export const Gitstat = () => {
 
     const usernames = {
         work: 'mdowais-techno',
-        personal: 'owii8247'
+        personal: 'owii-codes'
     };
 
     const currentUsername = usernames[activeTab];
