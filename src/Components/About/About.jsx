@@ -32,7 +32,7 @@ export const About = () => {
                 </p>
                 <div className="about__contact center">
                     <a
-                        href="https://github.com/owii8247"
+                        href="https://github.com/owii-codes"
                         aria-label="github"
                         target="_blank"
                         rel="noreferrer"
@@ -59,7 +59,7 @@ export const About = () => {
                         <PhoneIcon />
                     </a>
                     <a
-                        href="https://www.linkedin.com/in/md-owais-athar-a16337a2/"
+                        href="https://www.linkedin.com/in/owii-codes/"
                         aria-label="linkedin"
                         className="link link--icon"
                         target="_blank"
@@ -68,7 +68,7 @@ export const About = () => {
                         <LinkedInIcon />
                     </a>
                     <a
-                        href="https://twitter.com/Owii8247"
+                        href="https://twitter.com/owii_codes"
                         aria-label="twitter"
                         className="link link--icon"
                         target="_blank"
@@ -77,7 +77,7 @@ export const About = () => {
                         <TwitterIcon />
                     </a>
                     <a
-                        href="https://www.naukri.com/minis/creator-dashboard"
+                        href="https://www.naukri.com/minis/profile-pid-690373ed5132510023ec5929?utm_source=minis_creator_profile&utm_content=creator_profile_share"
                         aria-label="Naukri Creator Hub"
                         className="link link--icon"
                         target="_blank"
