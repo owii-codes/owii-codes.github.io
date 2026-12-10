@@ -7,7 +7,7 @@ const GitHub = () => {
 
   const usernames = {
     work: 'mdowais-techno',
-    personal: 'owii8247'
+    personal: 'owii-codes'
   };
 
   return (
