@@ -6,12 +6,14 @@ import {
   SiExpo, SiAndroidstudio, SiXcode, SiClaude, SiRazorpay,
   SiStripe, SiShopify, SiFigma, SiPostman, SiGit, SiVite,
   SiSqlalchemy, SiJsonwebtokens, SiSocketdotio, SiGraphql,
+  SiPydantic, SiWhatsapp, SiHtml5, SiBootstrap, SiAndroid, SiApple,
 } from "react-icons/si";
 import { FaAws, FaRobot } from "react-icons/fa6";
 import { RiBearSmileLine } from "react-icons/ri";
 import { VscAzureDevops } from "react-icons/vsc";
 import {
   TbApi, TbBrandReactNative, TbPrompt, TbBrandOpenai, TbBrandTwilio,
+  TbUserShield, TbKey, TbWebhook, TbMessageChatbot, TbTruckDelivery,
 } from "react-icons/tb";
 
 // Order matters: the first three (largest) groups share the top row.
@@ -31,6 +33,8 @@ export const stack = [
       { name: "Material UI", icon: SiMui },
       { name: "Chakra UI", icon: SiChakraui },
       { name: "Vite", icon: SiVite },
+      { name: "HTML5 & CSS3", icon: SiHtml5 },
+      { name: "Bootstrap", icon: SiBootstrap },
     ],
   },
   {
@@ -41,12 +45,16 @@ export const stack = [
       { name: "Python", icon: SiPython },
       { name: "FastAPI", icon: SiFastapi },
       { name: "SQLAlchemy", icon: SiSqlalchemy },
+      { name: "Pydantic", icon: SiPydantic },
       { name: "PHP", icon: SiPhp },
       { name: "Laravel", icon: SiLaravel },
       { name: "REST APIs", icon: TbApi },
       { name: "GraphQL", icon: SiGraphql },
       { name: "WebSockets", icon: SiSocketdotio },
-      { name: "JWT / RBAC", icon: SiJsonwebtokens },
+      { name: "JWT", icon: SiJsonwebtokens },
+      { name: "RBAC", icon: TbUserShield },
+      { name: "OAuth 2.0", icon: TbKey },
+      { name: "Webhooks", icon: TbWebhook },
     ],
   },
   {
@@ -56,9 +64,12 @@ export const stack = [
       { name: "Claude", icon: SiClaude },
       { name: "LLM Integrations", icon: FaRobot },
       { name: "Prompt Engineering", icon: TbPrompt },
+      { name: "AI Chatbots", icon: TbMessageChatbot },
       { name: "Razorpay", icon: SiRazorpay },
       { name: "Stripe", icon: SiStripe },
-      { name: "Twilio / WhatsApp", icon: TbBrandTwilio },
+      { name: "Shiprocket", icon: TbTruckDelivery },
+      { name: "Twilio", icon: TbBrandTwilio },
+      { name: "WhatsApp API", icon: SiWhatsapp },
       { name: "Shopify API", icon: SiShopify },
       { name: "Figma", icon: SiFigma },
       { name: "Postman", icon: SiPostman },
@@ -91,6 +102,8 @@ export const stack = [
     items: [
       { name: "React Native", icon: TbBrandReactNative },
       { name: "Expo", icon: SiExpo },
+      { name: "Android", icon: SiAndroid },
+      { name: "iOS", icon: SiApple },
       { name: "Android Studio", icon: SiAndroidstudio },
       { name: "Xcode", icon: SiXcode },
     ],

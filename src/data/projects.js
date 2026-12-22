@@ -36,7 +36,7 @@ const allProjects = [
     title: "MIDC & MSBTE ERP",
     subtitle: "Government ERP",
     description:
-      "ERP for the Maharashtra State Skill Development Society (MSSDS), serving MIDC and MSBTE.",
+      "ERP for the Maharashtra State Skill Development Society (MSSDS), serving MIDC and MSBTE. Tracks enrolments, attendance, admissions funnels and enquiries across centres, with live dashboards and leaderboards per centre.",
     metrics: [["5", "skill centres"], ["10+", "ERP modules"], ["3", "live dashboards"]],
     stack: ["Next.js 15", "React 19", "TanStack Query", "Zustand", "FastAPI", "PostgreSQL", "AWS EKS"],
     image: "/projects/midc-erp.webp", // user name and figures are masked
@@ -131,7 +131,7 @@ const allProjects = [
     title: "LinkLens Insight Hub",
     subtitle: "URL shortener with analytics",
     description:
-      "Premium URL shortener with deep, real-time click analytics.",
+      "Premium URL shortener with deep, real-time click analytics. Collision-safe short links, JWT-secured accounts, and a per-link dashboard with 14-day click trend charts.",
     metrics: [["7-char", "collision-safe slugs"], ["14-day", "click trend charts"]],
     stack: ["React", "TypeScript", "Vite", "Express", "PostgreSQL", "JWT", "Tailwind"],
     image: "https://github.com/user-attachments/assets/c311b7cb-1808-4589-98ce-38d7646e326b",
@@ -144,7 +144,7 @@ const allProjects = [
     title: "Premium Website",
     subtitle: "Transportation & logistics platform",
     description:
-      "Bilingual English/Arabic site with RTL/LTR layouts and dark/light themes.",
+      "Bilingual English/Arabic site for a logistics company. Layouts flip between RTL and LTR with the language, plus dark/light themes and a responsive design.",
     metrics: [["EN·AR", "bilingual"], ["RTL/LTR", "auto layout"], ["2", "themes"]],
     stack: ["React", "TypeScript", "Vite", "Node.js", "Tailwind"],
     image: "https://github.com/user-attachments/assets/34946027-8ef8-442d-9c5e-75fb45b1d5d4",
@@ -157,7 +157,7 @@ const allProjects = [
     title: "Wood Cabinet Factory",
     subtitle: "Catalogue site with admin dashboard",
     description:
-      "Full stack site with CRUD functionality managed from an admin dashboard.",
+      "Full stack catalogue site for a cabinet maker. Products and categories are managed with full CRUD from an admin dashboard, and customer sketches turn into a plan within 24 hours.",
     metrics: [["54", "products"], ["4", "categories"], ["24 h", "sketch-to-plan"]],
     stack: ["React", "TypeScript", "Vite", "Express", "PostgreSQL", "Tailwind"],
     image: "https://github.com/user-attachments/assets/808ee863-0dcc-49ec-a6cb-d536a10be919",
@@ -170,7 +170,7 @@ const allProjects = [
     title: "Offline Billing Pro",
     subtitle: "Offline-first desktop billing",
     description:
-      "High-performance desktop app calibrated for preprinted wholesale ledgers and thermal rolls — works fully offline.",
+      "High-performance desktop billing app calibrated for preprinted wholesale ledgers and thermal rolls. Data lives in a local SQLite database, so it keeps working with no internet.",
     metrics: [["100%", "offline"], ["2", "print formats"]],
     stack: ["React", "TypeScript", "Vite", "SQLite", "Node.js", "Tailwind"],
     image: "https://i.ibb.co/kg9txd6j/615846456-73b52ea5-ff75-470a-bd7a-f3c704e83bb9.png",
@@ -183,7 +183,7 @@ const allProjects = [
     description:
       "Premium site for a wedding and event caterer — services, gallery, testimonials and one-tap booking via call or WhatsApp.",
     metrics: [["6", "event types"], ["6-step", "booking journey"], ["1-tap", "call & WhatsApp"]],
-    stack: ["React", "TypeScript", "Tailwind", "SEO"],
+    stack: ["React", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "Responsive", "SEO"],
     image: "/projects/masterpiece-catering.webp",
     live: "https://masterpiececatering.lovable.app",
     status: "live",
@@ -195,7 +195,7 @@ const allProjects = [
     description:
       "Site for a mobile shop and authorised Vivo dealer — brands, repairs, accessories, EMI offers and click-to-call.",
     metrics: [["4", "EMI partners"], ["1-tap", "call & WhatsApp"]],
-    stack: ["React", "TypeScript", "Tailwind", "SEO"],
+    stack: ["React", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "Responsive", "SEO"],
     image: "/projects/beauty-telecom.webp",
     live: "https://beautytelecom.lovable.app",
     status: "live",
@@ -205,9 +205,9 @@ const allProjects = [
     title: "Mini Tube",
     subtitle: "Mobile-first video app",
     description:
-      "YouTube-style app with a trending feed, category filters and search, powered by the YouTube Data API.",
+      "Mobile-first YouTube-style app with a trending feed, category filters and search, powered by the YouTube Data API. Built mobile-first, so it feels like a native app on any phone.",
     metrics: [["9", "category filters"], ["v3", "YouTube Data API"]],
-    stack: ["React", "TypeScript", "Tailwind", "YouTube API"],
+    stack: ["React", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "YouTube API"],
     // Live site currently shows "Couldn't load videos … API quota" (Dec 2026).
     // Add a screenshot to public/projects/ once the API key is working again.
     initials: "MT",
