@@ -28,7 +28,7 @@ export default function Contact() {
     <section id="contact" className="section">
       <div className="container">
         <SectionHeader eyebrow="Contact" title="Let's build something.">
-          Hiring, freelance work through Orhan Infotech Studio, or just a hello — I usually reply within a day.
+          Opportunities, collaborations, or just a hello — I usually reply within a day.
         </SectionHeader>
 
         <div className="contact__grid">

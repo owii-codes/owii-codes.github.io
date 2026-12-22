@@ -5,10 +5,11 @@ import {
   SiSupabase, SiFirebase, SiSqlite, SiDocker, SiGithubactions, SiVercel,
   SiExpo, SiAndroidstudio, SiXcode, SiClaude, SiRazorpay,
   SiStripe, SiShopify, SiFigma, SiPostman, SiGit, SiVite,
-  SiSqlalchemy, SiJsonwebtokens, SiSocketdotio,
+  SiSqlalchemy, SiJsonwebtokens, SiSocketdotio, SiGraphql,
 } from "react-icons/si";
 import { FaAws, FaRobot } from "react-icons/fa6";
 import { RiBearSmileLine } from "react-icons/ri";
+import { VscAzureDevops } from "react-icons/vsc";
 import {
   TbApi, TbBrandReactNative, TbPrompt, TbBrandOpenai, TbBrandTwilio,
 } from "react-icons/tb";
@@ -42,6 +43,7 @@ export const stack = [
       { name: "PHP", icon: SiPhp },
       { name: "Laravel", icon: SiLaravel },
       { name: "REST APIs", icon: TbApi },
+      { name: "GraphQL", icon: SiGraphql },
       { name: "WebSockets", icon: SiSocketdotio },
       { name: "JWT / RBAC", icon: SiJsonwebtokens },
     ],
@@ -62,6 +64,7 @@ export const stack = [
     items: [
       { name: "AWS (EKS, S3)", icon: FaAws },
       { name: "Docker", icon: SiDocker },
+      { name: "Azure DevOps", icon: VscAzureDevops },
       { name: "CI/CD", icon: SiGithubactions },
       { name: "Vercel", icon: SiVercel },
       { name: "Git", icon: SiGit },

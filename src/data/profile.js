@@ -12,27 +12,23 @@ export const profile = {
   linkedinCommunity: "7.4K+",
 
   roles: [
+    "Software Engineer",
     "Full Stack Developer",
-    "MERN & Next.js Engineer",
+    "Next.js & FastAPI Engineer",
     "AI / LLM Integrations",
     "React Native Developer",
-    "Founder, Orhan Infotech Studio",
   ],
 
   tagline:
     "I build scalable web, mobile and AI-powered products end to end — from database schema to pixel-perfect UI.",
 
   currentRole: {
-    title: "MERN Full Stack Developer",
-    company: "Technocrats Horizons",
-    since: "Jun 2025",
-  },
-
-  studio: {
-    name: "Orhan Infotech Studio",
-    url: "https://orhaninfotechstudio.lovable.app/",
-    blurb:
-      "My independent studio — websites, mobile apps, ERPs and custom software for businesses and startups.",
+    title: "Software Engineer",
+    company: "Path Saathi",
+    companyFull: "Ampersand Group (Path Saathi)",
+    url: "https://pathsaathi.com",
+    since: "Aug 2026",
+    mode: "Hybrid",
   },
 
   email: "owais.athar.8092@gmail.com",
@@ -75,7 +71,7 @@ export const stats = [
 export const about = [
   `I'm ${profile.name}, a full stack developer from ${profile.hometown}, now based in ${profile.location}. I design and ship end-to-end products — backend architecture, REST APIs, databases, polished frontends and cross-platform mobile apps.`,
   "Lately my work centres on AI-powered products: LLM integrations, prompt engineering, chat assistants and automation workflows that remove manual effort for real businesses. I care about performance, security and code that the next developer can actually maintain.",
-  "Beyond engineering, I run Orhan Infotech Studio, create tech content on YouTube and Naukri Creator Hub, and share the story of switching from mechanical engineering to software — building in public for a 7.4K+ LinkedIn community.",
+  "Beyond engineering, I create tech content on YouTube and Naukri Creator Hub, and share the story of switching from mechanical engineering to software — building in public for a 7.4K+ LinkedIn community.",
 ];
 
 export const certifications = [

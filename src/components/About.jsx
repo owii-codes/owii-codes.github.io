@@ -6,7 +6,7 @@ export default function About() {
   return (
     <section id="about" className="section">
       <div className="container">
-        <SectionHeader eyebrow="About" title="Engineer, founder, creator." />
+        <SectionHeader eyebrow="About" title="Engineer, builder, creator." />
 
         <div className="about__grid">
           <div className="about__text reveal">
@@ -19,8 +19,8 @@ export default function About() {
             <div className="card facts reveal">
               <h3 className="card__title">Quick facts</h3>
               <ul>
-                <li><FiBriefcase aria-hidden /> <span>{profile.currentRole.title} at <strong>{profile.currentRole.company}</strong></span></li>
-                <li><FiZap aria-hidden /> <span>Founder of <a href={profile.studio.url} target="_blank" rel="noreferrer"><strong>{profile.studio.name}</strong> <FiExternalLink aria-hidden /></a></span></li>
+                <li><FiBriefcase aria-hidden /> <span>{profile.currentRole.title} at <a href={profile.currentRole.url} target="_blank" rel="noreferrer"><strong>{profile.currentRole.companyFull}</strong> <FiExternalLink aria-hidden /></a></span></li>
+                <li><FiZap aria-hidden /> <span>Building government-backed skilling, ERP and job platforms</span></li>
                 <li><FiMapPin aria-hidden /> <span>{profile.location} · from {profile.hometown}</span></li>
               </ul>
             </div>

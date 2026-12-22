@@ -1,6 +1,6 @@
 // Project catalogue.
 //
-// category: "work"     -> Professional & client work (featured)
+// category: "work"     -> Professional work (featured)
 //           "personal" -> Personal products
 //           "earlier"  -> Earlier work / bootcamp builds (collapsed by default)
 //
@@ -9,9 +9,58 @@
 //           Leave it out to show a styled placeholder with `initials`.
 
 const GH = "https://github.com/owii-codes";
+const PS = "Path Saathi · Ampersand Group";
 
 export const projects = [
-  // ─── Professional & client work ─────────────────────────────────────────
+  // ─── Professional work ───────────────────────────────────────────────────
+  // Path Saathi (Ampersand Group) — current role, Aug 2026 onwards
+  {
+    category: "work",
+    title: "PathSaathi",
+    subtitle: "The operating system for skilling in India",
+    description:
+      "Government-backed platform connecting online courses, Skill Development Centres, job placements and a learner's Skill Passport. Next.js frontend, async FastAPI backend, containerised on AWS EKS.",
+    stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker", "AWS EKS"],
+    image: "/projects/pathsaathi.webp",
+    live: "https://pathsaathi.com",
+    status: "live",
+    org: PS,
+  },
+  {
+    category: "work",
+    title: "MIDC & MSBTE ERP",
+    initials: "ERP",
+    subtitle: "Government ERP",
+    description:
+      "ERP for the Maharashtra State Skill Development Society (MSSDS), serving MIDC and MSBTE.",
+    stack: ["Next.js 15", "React 19", "TanStack Query", "Zustand", "FastAPI", "PostgreSQL", "AWS EKS"],
+    status: "soon",
+    org: PS,
+  },
+  {
+    category: "work",
+    title: "JobPortal",
+    initials: "JP",
+    subtitle: "Recruitment platform",
+    description:
+      "Job portal within the Path Saathi ecosystem, with candidate and recruiter workflows.",
+    stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
+    status: "soon",
+    org: PS,
+  },
+  {
+    category: "work",
+    title: "Job Drive",
+    initials: "JD",
+    subtitle: "Hiring drive management",
+    description:
+      "Organise and run hiring drives end to end, connecting skilled candidates with industry partners.",
+    stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
+    status: "soon",
+    org: PS,
+  },
+
+  // Technocrats Horizons — Jun 2025 to Jul 2026
   {
     category: "work",
     title: "ThreeView AI",
@@ -50,51 +99,6 @@ export const projects = [
     initials: "NP",
     status: "private",
     org: "Technocrats Horizons",
-  },
-  {
-    category: "work",
-    title: "PathSaathi",
-    subtitle: "The operating system for skilling in India",
-    description:
-      "One platform connecting online courses, Skill Development Centres, job placements and a learner's Skill Passport. Next.js frontend, async FastAPI backend, containerised on AWS EKS.",
-    stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker", "AWS EKS"],
-    image: "/projects/pathsaathi.webp",
-    live: "https://pathsaathi.com",
-    status: "live",
-    org: "Orhan Infotech Studio",
-  },
-  {
-    category: "work",
-    title: "MIDC & MSBTE ERP",
-    initials: "ERP",
-    subtitle: "Government ERP",
-    description:
-      "ERP for the Maharashtra State Skill Development Society (MSSDS), serving MIDC and MSBTE.",
-    stack: ["Next.js 15", "React 19", "TanStack Query", "Zustand", "FastAPI", "PostgreSQL", "AWS EKS"],
-    status: "soon",
-    org: "Orhan Infotech Studio",
-  },
-  {
-    category: "work",
-    title: "JobPortal",
-    initials: "JP",
-    subtitle: "Recruitment platform",
-    description:
-      "Job portal with candidate and recruiter workflows on a Next.js + FastAPI stack.",
-    stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
-    status: "soon",
-    org: "Orhan Infotech Studio",
-  },
-  {
-    category: "work",
-    title: "Job Drive",
-    initials: "JD",
-    subtitle: "Hiring drive management",
-    description:
-      "Platform for organising and running hiring drives end to end.",
-    stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
-    status: "soon",
-    org: "Orhan Infotech Studio",
   },
 
   // ─── Personal products ──────────────────────────────────────────────────

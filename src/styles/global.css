@@ -487,3 +487,6 @@ p { margin: 0; }
   .activity__head .tabs__count { display: none; }
   .activity__head .btn { width: 100%; }
 }
+
+.status { white-space: nowrap; flex: none; }
+.project__org { min-width: 0; line-height: 1.4; }
