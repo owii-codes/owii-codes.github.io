@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin, FaYoutube, FaInstagram, FaXTwitter, FaSuitcase } from "react-icons/fa6";
+import { FaGithub, FaLinkedin, FaYoutube, FaInstagram, FaFacebook, FaXTwitter, FaSuitcase } from "react-icons/fa6";
 import { profile } from "../data/profile.js";
 
 const ITEMS = [
@@ -6,6 +6,7 @@ const ITEMS = [
   { href: profile.socials.linkedin, label: "LinkedIn", icon: FaLinkedin },
   { href: profile.socials.youtube, label: "YouTube", icon: FaYoutube },
   { href: profile.socials.instagram, label: "Instagram", icon: FaInstagram },
+  { href: profile.socials.facebook, label: "Facebook", icon: FaFacebook },
   { href: profile.socials.twitter, label: "X (Twitter)", icon: FaXTwitter },
   { href: profile.socials.naukri, label: "Naukri Creator Hub", icon: FaSuitcase },
 ];

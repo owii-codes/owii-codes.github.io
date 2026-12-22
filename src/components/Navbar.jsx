@@ -41,7 +41,7 @@ export default function Navbar({ theme, onToggleTheme }) {
       <div className="nav__inner container">
         <a href="#home" className="nav__logo" onClick={() => setOpen(false)}>
           <span className="nav__logo-mark">OA</span>
-          <span className="nav__logo-text">owii<span className="accent">.codes</span></span>
+          <span className="nav__logo-text">owii<span className="accent">_codes</span></span>
         </a>
 
         <nav

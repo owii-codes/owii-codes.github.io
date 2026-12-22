@@ -29,34 +29,35 @@ export const projects = [
   {
     category: "work",
     title: "MIDC & MSBTE ERP",
-    initials: "ERP",
     subtitle: "Government ERP",
     description:
       "ERP for the Maharashtra State Skill Development Society (MSSDS), serving MIDC and MSBTE.",
     stack: ["Next.js 15", "React 19", "TanStack Query", "Zustand", "FastAPI", "PostgreSQL", "AWS EKS"],
-    status: "soon",
+    image: "/projects/midc-erp.webp", // user name and figures are masked
+    status: "live",
     org: PS,
   },
   {
     category: "work",
     title: "JobPortal",
-    initials: "JP",
     subtitle: "Recruitment platform",
     description:
       "Job portal within the Path Saathi ecosystem, with candidate and recruiter workflows.",
     stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
+    image: "/projects/pathsaathi-jobs.webp",
     status: "soon",
     org: PS,
   },
   {
     category: "work",
     title: "Job Drive",
-    initials: "JD",
     subtitle: "Hiring drive management",
     description:
-      "Organise and run hiring drives end to end, connecting skilled candidates with industry partners.",
+      "Free job search and walk-in hiring drives across Maharashtra — candidates' training records travel with every application.",
     stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
-    status: "soon",
+    image: "/projects/pathsaathi-jobs.webp",
+    live: "https://pathsaathi.com",
+    status: "live",
     org: PS,
   },
 
@@ -104,6 +105,17 @@ export const projects = [
   // ─── Personal products ──────────────────────────────────────────────────
   {
     category: "personal",
+    title: "Infographic AI Studio",
+    subtitle: "AI infographic generator",
+    description:
+      "Upload references, describe what you need and generate premium, downloadable infographics with AI — bring your own OpenAI, Gemini or Claude key.",
+    stack: ["React", "TypeScript", "Tailwind", "OpenAI", "Gemini", "Claude"],
+    image: "/projects/infographic-studio.webp",
+    live: "https://infographic-studio-app.lovable.app",
+    status: "live",
+  },
+  {
+    category: "personal",
     title: "LinkLens Insight Hub",
     subtitle: "URL shortener with analytics",
     description:
@@ -147,6 +159,41 @@ export const projects = [
     stack: ["React", "TypeScript", "Vite", "SQLite", "Node.js", "Tailwind"],
     image: "https://i.ibb.co/kg9txd6j/615846456-73b52ea5-ff75-470a-bd7a-f3c704e83bb9.png",
     status: "private",
+  },
+  {
+    category: "personal",
+    title: "Masterpiece Catering",
+    subtitle: "Business website · Giridih",
+    description:
+      "Premium site for a wedding and event caterer — services, gallery, testimonials and one-tap booking via call or WhatsApp.",
+    stack: ["React", "TypeScript", "Tailwind", "SEO"],
+    image: "/projects/masterpiece-catering.webp",
+    live: "https://masterpiececatering.lovable.app",
+    status: "live",
+  },
+  {
+    category: "personal",
+    title: "Beauty Telecom",
+    subtitle: "Business website · Madhupur",
+    description:
+      "Site for a mobile shop and authorised Vivo dealer — brands, repairs, accessories, EMI offers and click-to-call.",
+    stack: ["React", "TypeScript", "Tailwind", "SEO"],
+    image: "/projects/beauty-telecom.webp",
+    live: "https://beautytelecom.lovable.app",
+    status: "live",
+  },
+  {
+    category: "personal",
+    title: "Mini Tube",
+    subtitle: "Mobile-first video app",
+    description:
+      "YouTube-style app with a trending feed, category filters and search, powered by the YouTube Data API.",
+    stack: ["React", "TypeScript", "Tailwind", "YouTube API"],
+    // Live site currently shows "Couldn't load videos … API quota" (Dec 2026).
+    // Add a screenshot to public/projects/ once the API key is working again.
+    initials: "MT",
+    live: "https://owii-tube.lovable.app",
+    status: "live",
   },
 
   // ─── Earlier work (2022 bootcamp builds) ────────────────────────────────

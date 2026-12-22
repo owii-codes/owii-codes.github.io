@@ -9,7 +9,7 @@ export const profile = {
   location: "Hyderabad, India",
   hometown: "Giridih, Jharkhand",
   yearsExperience: "3.5+",
-  linkedinCommunity: "7.4K+",
+  linkedinCommunity: "7.9K+",
 
   roles: [
     "Software Engineer",
@@ -43,6 +43,7 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/owii-codes/",
     youtube: "https://www.youtube.com/@owii_codes",
     instagram: "https://www.instagram.com/owii_codes",
+    facebook: "https://www.facebook.com/share/1FmFHhn661/",
     twitter: "https://twitter.com/owii_codes",
     naukri:
       "https://www.naukri.com/minis/profile-pid-690373ed5132510023ec5929",
@@ -71,7 +72,7 @@ export const stats = [
 export const about = [
   `I'm ${profile.name}, a full stack developer from ${profile.hometown}, now based in ${profile.location}. I design and ship end-to-end products — backend architecture, REST APIs, databases, polished frontends and cross-platform mobile apps.`,
   "Lately my work centres on AI-powered products: LLM integrations, prompt engineering, chat assistants and automation workflows that remove manual effort for real businesses. I care about performance, security and code that the next developer can actually maintain.",
-  "Beyond engineering, I create tech content on YouTube and Naukri Creator Hub, and share the story of switching from mechanical engineering to software — building in public for a 7.4K+ LinkedIn community.",
+  `Beyond engineering, I create tech content on YouTube and Naukri Creator Hub, and share the story of switching from mechanical engineering to software — building in public for a ${profile.linkedinCommunity} LinkedIn community.`,
 ];
 
 export const certifications = [
