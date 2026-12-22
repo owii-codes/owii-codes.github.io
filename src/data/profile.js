@@ -1,5 +1,6 @@
 // Single source of truth for personal details.
 // Update a number here and it changes everywhere on the site.
+import { experienceYears } from "./experience.js";
 
 export const profile = {
   name: "Md Owais Athar",
@@ -8,7 +9,8 @@ export const profile = {
   title: "Full Stack Developer",
   location: "Hyderabad, India",
   hometown: "Giridih, Jharkhand",
-  yearsExperience: "3.5+",
+  yearsExperience: experienceYears.relevant, // software roles only (calculated)
+  totalExperience: experienceYears.total, // all work (calculated)
   linkedinCommunity: "7.9K+",
 
   roles: [
@@ -30,7 +32,7 @@ export const profile = {
   currentRole: {
     title: "Software Engineer",
     company: "Path Saathi",
-    companyFull: "Ampersand Group (Path Saathi)",
+    companyFull: "Path Saathi (Ampersand Group)",
     url: "https://pathsaathi.com",
     since: "Aug 2026",
   },
@@ -74,9 +76,9 @@ export const stats = [
 ];
 
 export const about = [
-  `I'm ${profile.name}, a full stack developer from ${profile.hometown}, now based in ${profile.location}. I design and ship end-to-end products - backend architecture, REST APIs, databases, polished frontends and cross-platform mobile apps.`,
+  `I'm ${profile.name}, a Full Stack Developer from ${profile.hometown}, now based in ${profile.location}. I design and ship end-to-end products - backend architecture, REST APIs, databases, polished frontends and cross-platform mobile apps.`,
   "Lately my work centres on AI-powered products: LLM integrations, prompt engineering, chat assistants and automation workflows that remove manual effort for real businesses. I care about performance, security and code that the next developer can actually maintain.",
-  `Beyond engineering, I create tech content on YouTube and Naukri Creator Hub, and share the story of switching from mechanical engineering to software - building in public for a ${profile.linkedinCommunity} LinkedIn community.`,
+  `Beyond engineering, I create tech content on YouTube, Instagram and Naukri Creator Hub, building in public for a ${profile.linkedinCommunity} LinkedIn community.`,
 ];
 
 export const certifications = [

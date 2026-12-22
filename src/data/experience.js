@@ -1,12 +1,15 @@
 // Newest first. type: "work" | "education"
+// relevant: true marks software roles. Experience years on the site are
+// calculated from these periods, so they stay correct as time passes.
 
 export const experience = [
   {
     type: "work",
     role: "Software Engineer",
-    org: "Ampersand Group (Path Saathi)",
+    org: "Path Saathi (Ampersand Group)",
     place: "Hyderabad",
     period: "Aug 2026 - Present",
+    relevant: true, // counts toward software experience
     current: true,
     link: "https://pathsaathi.com",
     points: [
@@ -22,6 +25,7 @@ export const experience = [
     org: "Technocrats Horizons Compusoft Pvt Ltd",
     place: "Hyderabad",
     period: "Jun 2025 - Jul 2026",
+    relevant: true, // counts toward software experience
     points: [
       "Led end-to-end delivery of e-commerce, LMS and AI-driven SaaS platforms (ThreeView AI, Nippon Ply, Team Hub).",
       "Integrated LLMs, prompt engineering and AI automation workflows - cutting manual content effort by ~50%.",
@@ -36,6 +40,7 @@ export const experience = [
     org: "Explore & Do Technologies Pvt Ltd",
     place: "Hyderabad",
     period: "May 2023 - May 2025",
+    relevant: true, // counts toward software experience
     points: [
       "Shipped 15 products end to end: 5 web platforms, 5 Android apps and 5 iOS apps, owning the full SDLC from requirements and design to testing, release and deployment.",
       "Built cross-platform mobile apps in React Native, with one codebase serving both Android and iOS, released through Android Studio and Xcode.",
@@ -93,3 +98,29 @@ export const experience = [
     ],
   },
 ];
+
+// ─── Years of experience ────────────────────────────────────────────────
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+function toIndex(text) {
+  if (/present/i.test(text)) { const d = new Date(); return d.getFullYear() * 12 + d.getMonth(); }
+  const [mon, year] = text.trim().split(/\s+/);
+  return Number(year) * 12 + MONTHS.indexOf(mon);
+}
+
+function monthsIn(period) {
+  const [from, to] = period.split(" - ");
+  return toIndex(to) - toIndex(from) + 1; // both months count
+}
+
+// 44 months -> "3.5+", 48 -> "4+": rounded down to the half year.
+function asYears(months) {
+  const half = Math.floor(months / 6) / 2;
+  return `${half}+`;
+}
+
+const work = experience.filter((e) => e.type === "work");
+export const experienceYears = {
+  relevant: asYears(work.filter((e) => e.relevant).reduce((n, e) => n + monthsIn(e.period), 0)),
+  total: asYears(work.reduce((n, e) => n + monthsIn(e.period), 0)),
+};

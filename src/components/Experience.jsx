@@ -1,5 +1,6 @@
 import { FiBriefcase, FiBookOpen, FiExternalLink } from "react-icons/fi";
 import { experience } from "../data/experience.js";
+import { profile } from "../data/profile.js";
 import SectionHeader from "./SectionHeader.jsx";
 
 export default function Experience() {
@@ -7,7 +8,7 @@ export default function Experience() {
     <section id="experience" className="section">
       <div className="container">
         <SectionHeader title="Experience & education">
-          From mechanical engineering to shipping production software - the path so far.
+          {profile.totalExperience} years of experience in total, {profile.yearsExperience} of them building production software.
         </SectionHeader>
 
         <ol className="timeline">
