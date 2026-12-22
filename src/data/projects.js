@@ -23,7 +23,7 @@ const allProjects = [
     subtitle: "The operating system for skilling in India",
     description:
       "Government-backed platform connecting online courses, Skill Development Centres, job placements and a learner's Skill Passport. Next.js frontend, async FastAPI backend, containerised on AWS EKS.",
-    metrics: [["8,370", "students supported"], ["75", "hiring partners"], ["62", "job-ready courses"]],
+    metrics: [["8,370", "students"], ["75", "hiring partners"], ["62", "courses"]],
     metricsNote: "Live on pathsaathi.com · Dec 2026",
     stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker", "AWS EKS"],
     image: "/projects/pathsaathi.webp",
@@ -37,7 +37,7 @@ const allProjects = [
     subtitle: "Government ERP",
     description:
       "ERP for the Maharashtra State Skill Development Society (MSSDS), serving MIDC and MSBTE. Tracks enrolments, attendance and admissions, with live dashboards and leaderboards per centre.",
-    metrics: [["5", "skill centres"], ["10+", "ERP modules"], ["3", "live dashboards"]],
+    metrics: [["5", "skill centres"], ["10+", "ERP modules"], ["3", "dashboards"]],
     stack: ["Next.js 15", "React 19", "TanStack Query", "Zustand", "FastAPI", "PostgreSQL", "AWS EKS"],
     image: "/projects/midc-erp.webp", // user name and figures are masked
     live: "https://midcerp.pathsaathi.com/",
@@ -50,7 +50,7 @@ const allProjects = [
     subtitle: "Hiring drive management",
     description:
       "Free job search and walk-in hiring drives across Maharashtra, with verified candidates and employers. Search by role, employer or city, and each candidate's training record travels with every application.",
-    metrics: [["336", "companies hiring"], ["5", "upcoming drives"], ["100%", "employers verified"]],
+    metrics: [["336", "companies"], ["5", "upcoming drives"], ["100%", "verified"]],
     metricsNote: "Live on jobs.pathsaathi.com · Dec 2026",
     stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
     image: "/projects/pathsaathi-jobs.webp",
@@ -64,7 +64,7 @@ const allProjects = [
     subtitle: "Recruitment platform",
     description:
       "Job portal in the Path Saathi ecosystem, with separate candidate and recruiter workflows — profiles, job postings and applications — built on the same Next.js and FastAPI stack as the main platform.",
-    metrics: [["2", "user roles"], ["3", "core workflows"], ["1", "shared Path Saathi stack"]],
+    metrics: [["2", "user roles"], ["3", "workflows"], ["1", "shared stack"]],
     stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
     image: "/projects/pathsaathi-jobs.webp",
     status: "soon",
@@ -76,7 +76,7 @@ const allProjects = [
     subtitle: "AI voice interview platform",
     description:
       "AI voice interviewer for Path Saathi's Skill Passport. An AI host asks each question aloud, candidates answer on camera against a timer, and speech is transcribed live, with OpenAI powering the interviewer.",
-    metrics: [["Voice", "AI interviewer"], ["Live", "speech-to-text"], ["Timed", "answers on camera"]],
+    metrics: [["Voice", "AI interviewer"], ["Live", "transcripts"], ["Timed", "answers"]],
     stack: ["Next.js", "TypeScript", "Tailwind", "Drizzle", "PostgreSQL", "OpenAI", "AWS S3"],
     image: "/projects/ai-skill-passport.webp", // webcam tile cropped out
     live: "https://ai-interview.pathsaathi.com/",
@@ -89,7 +89,7 @@ const allProjects = [
     subtitle: "Path Saathi LMS",
     description:
       "Learner dashboard for Path Saathi's courses, with NSQF-aligned courses, tests and certificates in one place. Tracks learning streaks, time invested and completion, behind the same single PathSaathi login.",
-    metrics: [["4", "learner modules"], ["NSQF", "aligned courses"], ["1", "login across Path Saathi"]],
+    metrics: [["4", "modules"], ["NSQF", "aligned"], ["1", "login"]],
     stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker", "AWS EKS"],
     image: "/projects/pathsaathi-lms.webp",
     live: "https://lms.pathsaathi.com/",
@@ -104,7 +104,7 @@ const allProjects = [
     subtitle: "3D product visualization & e-commerce SaaS",
     description:
       "SaaS that lets stores create and publish interactive 3D product experiences. Shopify/WooCommerce sync, AI 2D-to-3D generation via Tripo AI, subscriptions and payments.",
-    metrics: [["70%", "faster product setup"], ["60%", "faster 3D content"], ["50%", "less manual ops"]],
+    metrics: [["70%", "faster setup"], ["60%", "faster 3D"], ["50%", "less manual ops"]],
     stack: ["React", "TypeScript", "Node.js", "Express", "Supabase", "AWS", "LLMs"],
     image: "/projects/threeview.webp",
     live: "https://threeview.ai",
@@ -117,7 +117,7 @@ const allProjects = [
     subtitle: "AI-powered learning management system",
     description:
       "LMS with course management, assessments, certification and progress tracking — plus LLM-driven recommendations, chatbot assistance and content automation.",
-    metrics: [["50%", "less manual content work"], ["40%", "faster API responses"], ["35%", "higher engagement"]],
+    metrics: [["50%", "less manual"], ["40%", "faster APIs"], ["35%", "more engagement"]],
     stack: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "AWS", "LLMs"],
     // Live URL is showing a maintenance page (Dec 2026). When it is back, restore:
     //   live: "https://new-teamhub.technocratshorizons.com/",  status: "live",
@@ -131,7 +131,7 @@ const allProjects = [
     subtitle: "Multi-vendor e-commerce platform",
     description:
       "Vendor onboarding, catalogue management for 10,000+ products, secure checkout and settlements, with Razorpay refunds, Shiprocket fulfilment and Email/SMS/WhatsApp notifications.",
-    metrics: [["10K+", "product records"], ["40%", "better fulfilment"], ["30%", "fewer payment issues"]],
+    metrics: [["10K+", "products"], ["40%", "better fulfilment"], ["30%", "fewer pay errors"]],
     stack: ["React", "TypeScript", "Tailwind", "Node.js", "MongoDB", "Razorpay", "Shiprocket"],
     initials: "NP",
     status: "private",
@@ -145,7 +145,7 @@ const allProjects = [
     subtitle: "AI infographic generator",
     description:
       "Upload references, describe what you need and generate premium, downloadable infographics with AI — bring your own OpenAI, Gemini or Claude key.",
-    metrics: [["3", "AI providers"], ["BYOK", "bring your own key"]],
+    metrics: [["3", "AI providers"], ["BYOK", "own API key"], ["3-step", "workflow"]],
     stack: ["React", "TypeScript", "Tailwind", "OpenAI", "Gemini", "Claude"],
     image: "/projects/infographic-studio.webp",
     live: "https://infographic-studio-app.lovable.app",
@@ -157,7 +157,7 @@ const allProjects = [
     subtitle: "URL shortener with analytics",
     description:
       "Premium URL shortener with deep, real-time click analytics. Collision-safe short links, JWT-secured accounts, and a per-link dashboard with 14-day click trend charts.",
-    metrics: [["7-char", "collision-safe slugs"], ["14-day", "click trend charts"]],
+    metrics: [["7-char", "short slugs"], ["14-day", "click trends"], ["JWT", "secure auth"]],
     stack: ["React", "TypeScript", "Vite", "Express", "PostgreSQL", "JWT", "Tailwind"],
     image: "https://github.com/user-attachments/assets/c311b7cb-1808-4589-98ce-38d7646e326b",
     live: "https://linklens-insight-hub.lovable.app/",
@@ -183,7 +183,7 @@ const allProjects = [
     subtitle: "Catalogue site with admin dashboard",
     description:
       "Full stack catalogue site for a cabinet maker. Products and categories are managed with full CRUD from an admin dashboard, and customer sketches turn into a plan within 24 hours.",
-    metrics: [["54", "products"], ["4", "categories"], ["24 h", "sketch-to-plan"]],
+    metrics: [["54", "products"], ["4", "categories"], ["24 h", "sketch to plan"]],
     stack: ["React", "TypeScript", "Vite", "Express", "PostgreSQL", "Tailwind"],
     image: "https://github.com/user-attachments/assets/808ee863-0dcc-49ec-a6cb-d536a10be919",
     live: "https://wood-cabinet-factory.lovable.app/",
@@ -196,7 +196,7 @@ const allProjects = [
     subtitle: "Endpoint monitoring & response testing",
     description:
       "Monitoring suite that fires repeated requests at many URLs on per-target intervals, routed through a server proxy to get past CORS. Live KPIs, a filterable request console and CSV/JSON log export.",
-    metrics: [["6", "live KPIs"], ["5", "target filters"], ["CSV/JSON", "log export"]],
+    metrics: [["6", "live KPIs"], ["5", "filters"], ["2", "export formats"]],
     stack: ["React", "TypeScript", "Tailwind", "Node.js", "REST", "Google AI Studio"],
     image: "/projects/multi-url-tester.webp",
     live: "https://multi-url-request-tester.ai.studio",
@@ -208,7 +208,7 @@ const allProjects = [
     subtitle: "Offline-first desktop billing",
     description:
       "High-performance desktop billing app calibrated for preprinted wholesale ledgers and thermal rolls. Data lives in a local SQLite database, so it keeps working with no internet.",
-    metrics: [["100%", "offline"], ["2", "print formats"]],
+    metrics: [["100%", "offline"], ["2", "print formats"], ["SQLite", "local data"]],
     stack: ["React", "TypeScript", "Vite", "SQLite", "Node.js", "Tailwind"],
     image: "https://i.ibb.co/kg9txd6j/615846456-73b52ea5-ff75-470a-bd7a-f3c704e83bb9.png",
     status: "private",
@@ -219,7 +219,7 @@ const allProjects = [
     subtitle: "Business website · Giridih",
     description:
       "Premium site for a wedding and event caterer in Giridih — services for six event types, a gallery, testimonials and a six-step booking journey ending in a one-tap call or WhatsApp. SEO-ready.",
-    metrics: [["6", "event types"], ["6-step", "booking journey"], ["1-tap", "call & WhatsApp"]],
+    metrics: [["6", "event types"], ["6-step", "booking"], ["1-tap", "call & WhatsApp"]],
     stack: ["React", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "Responsive", "SEO"],
     image: "/projects/masterpiece-catering.webp",
     live: "https://masterpiececatering.lovable.app",
@@ -231,7 +231,7 @@ const allProjects = [
     subtitle: "Business website · Madhupur",
     description:
       "Site for a mobile shop and authorised Vivo dealer in Madhupur — brands, repairs, accessories and EMI offers from four finance partners, with one-tap call and WhatsApp. SEO-ready and fully responsive.",
-    metrics: [["4", "EMI partners"], ["1-tap", "call & WhatsApp"]],
+    metrics: [["4", "EMI partners"], ["1-tap", "call & WhatsApp"], ["Vivo", "authorised dealer"]],
     stack: ["React", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "Responsive", "SEO"],
     image: "/projects/beauty-telecom.webp",
     live: "https://beautytelecom.lovable.app",
@@ -243,7 +243,7 @@ const allProjects = [
     subtitle: "Mobile-first video app",
     description:
       "Mobile-first YouTube-style app with a trending feed, category filters and search, powered by the YouTube Data API. Built mobile-first, so it feels like a native app on any phone.",
-    metrics: [["9", "category filters"], ["v3", "YouTube Data API"]],
+    metrics: [["9", "categories"], ["v3", "YouTube API"], ["1", "trending feed"]],
     stack: ["React", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "YouTube API"],
     // Live site currently shows "Couldn't load videos … API quota" (Dec 2026).
     // Add a screenshot to public/projects/ once the API key is working again.
