@@ -47,7 +47,7 @@ export default function Hero() {
             <img src={photo} alt={`Portrait of ${profile.name}`} width="420" height="420" fetchPriority="high" />
           </div>
           <div className="hero__badge hero__badge--top">
-            <strong>{profile.yearsExperience}</strong> yrs dev experience
+            <strong>{profile.totalExperience}</strong> Years
           </div>
           <div className="hero__badge hero__badge--bottom">
             <span className="mono">{"</>"}</span> Web · Mobile · AI

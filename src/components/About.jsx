@@ -42,7 +42,7 @@ export default function About() {
               <ul>
                 <li><FiBriefcase aria-hidden /> <span>{profile.currentRole.title} at <a href={profile.currentRole.url} target="_blank" rel="noreferrer"><strong>{profile.currentRole.companyFull}</strong> <FiExternalLink aria-hidden /></a></span></li>
                 <li><FiZap aria-hidden /> <span>Building government-backed skilling, ERP, LMS, job and AI skill interview platforms</span></li>
-                <li><FiClock aria-hidden /> <span><strong>{profile.totalExperience} years</strong> total experience · <strong>{profile.yearsExperience}</strong> in software</span></li>
+                <li><FiClock aria-hidden /> <span><strong>{profile.totalExperience} years</strong> Total Experience · <strong>{profile.yearsExperience} years</strong> building production software</span></li>
                 <li><FiMapPin aria-hidden /> <span>{profile.location} · from {profile.hometown}</span></li>
               </ul>
             </div>

@@ -8,7 +8,7 @@ export default function Experience() {
     <section id="experience" className="section">
       <div className="container">
         <SectionHeader title="Experience & education">
-          {profile.totalExperience} years of experience in total, {profile.yearsExperience} of them building production software.
+          {profile.totalExperience} years Total Experience · {profile.yearsExperience} years building production software
         </SectionHeader>
 
         <ol className="timeline">
