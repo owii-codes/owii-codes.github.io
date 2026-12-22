@@ -79,7 +79,8 @@ const allProjects = [
     metrics: [["Voice", "AI interviewer"], ["Live", "speech-to-text"], ["Timed", "answers on camera"]],
     stack: ["Next.js", "TypeScript", "Tailwind", "Drizzle", "PostgreSQL", "OpenAI", "AWS S3"],
     image: "/projects/ai-skill-passport.webp", // webcam tile cropped out
-    status: "private",
+    live: "https://ai-interview.pathsaathi.com/",
+    status: "live",
     org: PS,
   },
 

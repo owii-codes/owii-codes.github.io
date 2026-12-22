@@ -24,6 +24,7 @@ export const stack = [
     items: [
       { name: "React", icon: SiReact },
       { name: "Next.js", icon: SiNextdotjs },
+      { name: "Vite", icon: SiVite },
       { name: "TypeScript", icon: SiTypescript },
       { name: "JavaScript", icon: SiJavascript },
       { name: "Tailwind CSS", icon: SiTailwindcss },
@@ -33,7 +34,6 @@ export const stack = [
       { name: "Redux", icon: SiRedux },
       { name: "Material UI", icon: SiMui },
       { name: "Chakra UI", icon: SiChakraui },
-      { name: "Vite", icon: SiVite },
       { name: "HTML5 & CSS3", icon: SiHtml5 },
       { name: "Bootstrap", icon: SiBootstrap },
       { name: "Figma", icon: SiFigma },
@@ -58,7 +58,6 @@ export const stack = [
       { name: "OAuth 2.0", icon: TbKey },
       { name: "Webhooks", icon: TbWebhook },
       { name: "Swagger", icon: SiSwagger },
-      { name: "Postman", icon: SiPostman },
     ],
   },
   {
@@ -69,12 +68,12 @@ export const stack = [
       { name: "Google AI Studio", icon: SiGooglegemini },
       { name: "Google Flow", icon: SiGoogle },
       { name: "LLM Integrations", icon: FaRobot },
+      { name: "Twilio", icon: TbBrandTwilio },
       { name: "Prompt Engineering", icon: TbPrompt },
       { name: "AI Chatbots", icon: TbMessageChatbot },
       { name: "Razorpay", icon: SiRazorpay },
       { name: "Stripe", icon: SiStripe },
       { name: "Shiprocket", icon: TbTruckDelivery },
-      { name: "Twilio", icon: TbBrandTwilio },
       { name: "WhatsApp API", icon: SiWhatsapp },
       { name: "SendGrid", icon: TbMail },
       { name: "Shopify API", icon: SiShopify },
@@ -92,7 +91,7 @@ export const stack = [
     ],
   },
   {
-    group: "Cloud & DevOps",
+    group: "Cloud, DevOps & Tools",
     items: [
       { name: "AWS (EKS, S3)", icon: FaAws },
       { name: "Docker", icon: SiDocker },
@@ -100,6 +99,7 @@ export const stack = [
       { name: "CI/CD", icon: SiGithubactions },
       { name: "Vercel", icon: SiVercel },
       { name: "Git", icon: SiGit },
+      { name: "Postman", icon: SiPostman },
     ],
   },
   {

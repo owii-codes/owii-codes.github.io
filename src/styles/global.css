@@ -451,7 +451,8 @@ p { margin: 0; }
 .stack__group { padding: 1.5rem; }
 .stack__items { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .stack__item {
-  display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.45rem 0.8rem;
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.45rem 0.8rem;
+  flex: 1 1 auto; /* badges stretch so every row runs edge to edge */
   border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--border);
   font-size: 0.88rem; transition: border-color 0.2s, transform 0.2s var(--ease);
 }
