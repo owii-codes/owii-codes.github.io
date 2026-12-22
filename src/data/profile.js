@@ -14,6 +14,8 @@ export const profile = {
   roles: [
     "Software Engineer",
     "Full Stack Developer",
+    "Frontend Developer",
+    "Backend Developer",
     "Next.js & FastAPI Engineer",
     "AI / LLM Integrations",
     "React Native Developer",
