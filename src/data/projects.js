@@ -1,0 +1,203 @@
+// Project catalogue.
+//
+// category: "work"     -> Professional & client work (featured)
+//           "personal" -> Personal products
+//           "earlier"  -> Earlier work / bootcamp builds (collapsed by default)
+//
+// status:   "live" | "private" | "soon"
+// image:    screenshot path (put files in public/projects/) or URL.
+//           Leave it out to show a styled placeholder with `initials`.
+
+const GH = "https://github.com/owii-codes";
+
+export const projects = [
+  // ─── Professional & client work ─────────────────────────────────────────
+  {
+    category: "work",
+    title: "ThreeView AI",
+    subtitle: "3D product visualization & e-commerce SaaS",
+    description:
+      "SaaS that lets stores create and publish interactive 3D product experiences. Shopify/WooCommerce sync, AI 2D-to-3D generation via Tripo AI, subscriptions and payments.",
+    highlights: ["70% faster product setup", "60% faster 3D content creation"],
+    stack: ["React", "TypeScript", "Node.js", "Express", "Supabase", "AWS", "LLMs"],
+    image: "/projects/threeview.webp",
+    live: "https://threeview.ai",
+    status: "live",
+    org: "Technocrats Horizons",
+  },
+  {
+    category: "work",
+    title: "Team Hub",
+    subtitle: "AI-powered learning management system",
+    description:
+      "LMS with course management, assessments, certification and progress tracking — plus LLM-driven recommendations, chatbot assistance and content automation.",
+    highlights: ["50% less manual content work", "40% faster API responses"],
+    stack: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "AWS", "LLMs"],
+    // Live URL is showing a maintenance page (Dec 2026). When it is back, restore:
+    //   live: "https://new-teamhub.technocratshorizons.com/",  status: "live",
+    initials: "TH",
+    status: "private",
+    org: "Technocrats Horizons",
+  },
+  {
+    category: "work",
+    title: "Nippon Ply",
+    subtitle: "Multi-vendor e-commerce platform",
+    description:
+      "Vendor onboarding, catalogue management for 10,000+ products, secure checkout and settlements, with Razorpay refunds, Shiprocket fulfilment and Email/SMS/WhatsApp notifications.",
+    highlights: ["40% better fulfilment efficiency", "35% faster APIs"],
+    stack: ["React", "TypeScript", "Tailwind", "Node.js", "MongoDB", "Razorpay", "Shiprocket"],
+    initials: "NP",
+    status: "private",
+    org: "Technocrats Horizons",
+  },
+  {
+    category: "work",
+    title: "PathSaathi",
+    subtitle: "The operating system for skilling in India",
+    description:
+      "One platform connecting online courses, Skill Development Centres, job placements and a learner's Skill Passport. Next.js frontend, async FastAPI backend, containerised on AWS EKS.",
+    stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker", "AWS EKS"],
+    image: "/projects/pathsaathi.webp",
+    live: "https://pathsaathi.com",
+    status: "live",
+    org: "Orhan Infotech Studio",
+  },
+  {
+    category: "work",
+    title: "MIDC & MSBTE ERP",
+    initials: "ERP",
+    subtitle: "Government ERP",
+    description:
+      "ERP for the Maharashtra State Skill Development Society (MSSDS), serving MIDC and MSBTE.",
+    stack: ["Next.js 15", "React 19", "TanStack Query", "Zustand", "FastAPI", "PostgreSQL", "AWS EKS"],
+    status: "soon",
+    org: "Orhan Infotech Studio",
+  },
+  {
+    category: "work",
+    title: "JobPortal",
+    initials: "JP",
+    subtitle: "Recruitment platform",
+    description:
+      "Job portal with candidate and recruiter workflows on a Next.js + FastAPI stack.",
+    stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
+    status: "soon",
+    org: "Orhan Infotech Studio",
+  },
+  {
+    category: "work",
+    title: "Job Drive",
+    initials: "JD",
+    subtitle: "Hiring drive management",
+    description:
+      "Platform for organising and running hiring drives end to end.",
+    stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
+    status: "soon",
+    org: "Orhan Infotech Studio",
+  },
+
+  // ─── Personal products ──────────────────────────────────────────────────
+  {
+    category: "personal",
+    title: "LinkLens Insight Hub",
+    subtitle: "URL shortener with analytics",
+    description:
+      "Premium URL shortener with deep, real-time click analytics.",
+    stack: ["React", "TypeScript", "Vite", "Express", "PostgreSQL", "JWT", "Tailwind"],
+    image: "https://github.com/user-attachments/assets/c311b7cb-1808-4589-98ce-38d7646e326b",
+    live: "https://linklens-insight-hub.lovable.app/",
+    code: `${GH}/linklens-pro`,
+    status: "live",
+  },
+  {
+    category: "personal",
+    title: "Premium Website",
+    subtitle: "Transportation & logistics platform",
+    description:
+      "Bilingual English/Arabic site with RTL/LTR layouts and dark/light themes.",
+    stack: ["React", "TypeScript", "Vite", "Node.js", "Tailwind"],
+    image: "https://github.com/user-attachments/assets/34946027-8ef8-442d-9c5e-75fb45b1d5d4",
+    live: "https://premium-webdesign.lovable.app",
+    code: `${GH}/premium-webdesign`,
+    status: "live",
+  },
+  {
+    category: "personal",
+    title: "Wood Cabinet Factory",
+    subtitle: "Catalogue site with admin dashboard",
+    description:
+      "Full stack site with CRUD functionality managed from an admin dashboard.",
+    stack: ["React", "TypeScript", "Vite", "Express", "PostgreSQL", "Tailwind"],
+    image: "https://github.com/user-attachments/assets/808ee863-0dcc-49ec-a6cb-d536a10be919",
+    live: "https://wood-cabinet-factory.lovable.app/",
+    code: `${GH}/ember-catalog`,
+    status: "live",
+  },
+  {
+    category: "personal",
+    title: "Offline Billing Pro",
+    subtitle: "Offline-first desktop billing",
+    description:
+      "High-performance desktop app calibrated for preprinted wholesale ledgers and thermal rolls — works fully offline.",
+    stack: ["React", "TypeScript", "Vite", "SQLite", "Node.js", "Tailwind"],
+    image: "https://i.ibb.co/kg9txd6j/615846456-73b52ea5-ff75-470a-bd7a-f3c704e83bb9.png",
+    status: "private",
+  },
+
+  // ─── Earlier work (2022 bootcamp builds) ────────────────────────────────
+  {
+    category: "earlier",
+    title: "foundit (Monster)",
+    description: "Full stack MERN job platform with an admin dashboard.",
+    stack: ["MongoDB", "Express", "React", "Node.js", "Chakra UI"],
+    image: "https://user-images.githubusercontent.com/100846987/212459270-e62d3bd1-d9ff-4b83-9fb2-bfb3d9c32734.PNG",
+    live: "https://monster-gamma.vercel.app/",
+    code: `${GH}/foundit_clone`,
+  },
+  {
+    category: "earlier",
+    title: "Urban Company",
+    description: "Home-services platform clone, built by a team of 4 in 5 days.",
+    stack: ["React", "Chakra UI", "Swiper", "JSON Server"],
+    image: "https://user-images.githubusercontent.com/101389401/194386115-bb71c308-ceeb-41a2-a9bf-700defde1c18.png",
+    live: "https://urban-company-kappa.vercel.app/",
+    code: "https://github.com/sonuprasad66/tense-visitor-349",
+  },
+  {
+    category: "earlier",
+    title: "Fraazo",
+    description: "Online grocery store for fresh fruit and vegetables, built solo in 5 days.",
+    stack: ["React", "Chakra UI", "Swiper", "JSON Server"],
+    image: "https://user-images.githubusercontent.com/100846987/187068221-894765e4-7b1c-46af-b61c-cce751225e26.PNG",
+    live: "https://project-fraazo.vercel.app/",
+    code: `${GH}/cumbersome-order-6762`,
+  },
+  {
+    category: "earlier",
+    title: "Shine",
+    description: "Online job portal, built solo in 5 days.",
+    stack: ["React", "Chakra UI", "Swiper"],
+    image: "https://user-images.githubusercontent.com/100846987/180617186-325a1514-9bba-4656-9051-3adfd89c8df2.PNG",
+    live: "https://shine-kappa.vercel.app/",
+    code: `${GH}/delicious-thunder-1104`,
+  },
+  {
+    category: "earlier",
+    title: "Overstock",
+    description: "E-commerce site built by a team of 6 in 5 days.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    image: "https://user-images.githubusercontent.com/100846987/167412414-ae5bde53-d768-4b19-a244-67ea6109defb.PNG",
+    live: "https://radiant-fairy-66db6d.netlify.app/",
+    code: `${GH}/Unit3_Overstock_Project`,
+  },
+  {
+    category: "earlier",
+    title: "YouTube Mini",
+    description: "Ad-free YouTube search and player using the YouTube Data API.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    image: "https://user-images.githubusercontent.com/100846987/171915023-44e6b950-8616-46b9-ad83-d5a6b67e75ad.PNG",
+    live: "https://superb-panda-f470b5.netlify.app/",
+    code: `${GH}/YouTube_Mini_App`,
+  },
+];
