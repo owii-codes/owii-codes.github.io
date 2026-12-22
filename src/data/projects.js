@@ -11,7 +11,7 @@
 //           Leave it out to show a styled placeholder with `initials`.
 
 const GH = "https://github.com/owii-codes";
-const PS = "Path Saathi · Ampersand Group";
+const PS = "Path Saathi";
 
 export const projects = [
   // ─── Professional work ───────────────────────────────────────────────────
@@ -143,7 +143,7 @@ export const projects = [
     subtitle: "Transportation & logistics platform",
     description:
       "Bilingual English/Arabic site with RTL/LTR layouts and dark/light themes.",
-    metrics: [["EN · AR", "bilingual"], ["RTL · LTR", "auto layout"], ["2", "themes"]],
+    metrics: [["EN·AR", "bilingual"], ["RTL/LTR", "auto layout"], ["2", "themes"]],
     stack: ["React", "TypeScript", "Vite", "Node.js", "Tailwind"],
     image: "https://github.com/user-attachments/assets/34946027-8ef8-442d-9c5e-75fb45b1d5d4",
     live: "https://premium-webdesign.lovable.app",

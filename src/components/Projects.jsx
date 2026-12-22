@@ -35,60 +35,66 @@ function Thumb({ project }) {
   );
 }
 
+// Every card renders the same 8 slots in the same order. The card is a CSS
+// subgrid, so each slot lines up with the same slot in the neighbouring cards.
 function ProjectCard({ project }) {
   const status = project.status && STATUS[project.status];
   const StatusIcon = status?.icon;
+  const hasLinks = project.live || project.code;
 
   return (
     <article className="card project reveal">
       <Thumb project={project} />
-      <div className="project__body">
-        <div className="project__meta">
-          {project.org && <span className="project__org">{project.org}</span>}
-          {status && (
-            <span className={`status ${status.cls}`}>
-              {StatusIcon ? <StatusIcon aria-hidden /> : <span className="status__dot" aria-hidden />}
-              {status.label}
-            </span>
-          )}
-        </div>
-        <h3 className="project__title">{project.title}</h3>
-        {project.subtitle && <p className="project__subtitle">{project.subtitle}</p>}
-        <p className="project__desc">{project.description}</p>
 
-        {project.metrics && (
-          <div className="metrics">
-            <dl className={`metrics__grid metrics__grid--${project.metrics.length}`}>
-              {project.metrics.map(([value, label]) => (
-                <div key={label} className="metrics__item">
-                  <dt>{label}</dt>
-                  <dd>{value}</dd>
-                </div>
-              ))}
-            </dl>
-            {project.metricsNote && (
-              <p className="metrics__note"><span className="status__dot" aria-hidden /> {project.metricsNote}</p>
-            )}
-          </div>
+      <div className="project__meta">
+        <span className="project__org">{project.org || "Personal project"}</span>
+        {status && (
+          <span className={`status ${status.cls}`}>
+            {StatusIcon ? <StatusIcon aria-hidden /> : <span className="status__dot" aria-hidden />}
+            {status.label}
+          </span>
         )}
+      </div>
 
-        <ul className="tags">
-          {project.stack.map((t) => <li key={t} className="tag">{t}</li>)}
-        </ul>
+      <h3 className="project__title">{project.title}</h3>
+      <p className="project__subtitle">{project.subtitle}</p>
+      <p className="project__desc">{project.description}</p>
 
-        {(project.live || project.code) && (
-          <div className="project__links">
-            {project.live && (
-              <a href={project.live} target="_blank" rel="noreferrer" className="btn btn--primary btn--sm">
-                Live site <FiArrowUpRight aria-hidden />
-              </a>
-            )}
-            {project.code && (
-              <a href={project.code} target="_blank" rel="noreferrer" className="btn btn--ghost btn--sm">
-                <FiGithub aria-hidden /> Code
-              </a>
-            )}
-          </div>
+      <div className="metrics">
+        {project.metrics && (
+          <dl className={`metrics__grid metrics__grid--${project.metrics.length}`}>
+            {project.metrics.map(([value, label]) => (
+              <div key={label} className="metrics__item">
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
+        {project.metricsNote && (
+          <p className="metrics__note"><span className="status__dot" aria-hidden /> {project.metricsNote}</p>
+        )}
+      </div>
+
+      <ul className="tags project__tags">
+        {project.stack.map((t) => <li key={t} className="tag">{t}</li>)}
+      </ul>
+
+      <div className="project__links">
+        {project.live && (
+          <a href={project.live} target="_blank" rel="noreferrer" className="btn btn--primary btn--sm">
+            Live site <FiArrowUpRight aria-hidden />
+          </a>
+        )}
+        {project.code && (
+          <a href={project.code} target="_blank" rel="noreferrer" className="btn btn--ghost btn--sm">
+            <FiGithub aria-hidden /> Code
+          </a>
+        )}
+        {!hasLinks && (
+          <span className="project__nolink">
+            {project.status === "soon" ? <><FiClock aria-hidden /> Launching soon</> : <><FiLock aria-hidden /> Private / internal system</>}
+          </span>
         )}
       </div>
     </article>

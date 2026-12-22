@@ -28,12 +28,12 @@ export const reels = [
   {
     slug: "ai-cyber-security",
     title: "AI & cyber security — encryption ka future",
-    url: "https://www.instagram.com/reel/DhNEvgtONO4/",
+    url: "https://www.instagram.com/reel/Dg9Vf5toUNV/",
   },
   {
     slug: "interview-database",
     title: "Interview: kaunsa database use karoge?",
-    url: "https://www.instagram.com/reel/Dg9Vf5toUNV/",
+    url: "https://www.instagram.com/reel/DhNEvgtONO4/",
   },
   {
     slug: "click-login",
