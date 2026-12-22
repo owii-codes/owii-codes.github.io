@@ -2,7 +2,7 @@ import { FiArrowRight, FiDownload, FiMapPin } from "react-icons/fi";
 import { profile, stats } from "../data/profile.js";
 import Typewriter from "./Typewriter.jsx";
 import Socials from "./Socials.jsx";
-import photo from "../assets/profile.webp";
+import photo from "../assets/creator.webp";
 
 export default function Hero() {
   return (

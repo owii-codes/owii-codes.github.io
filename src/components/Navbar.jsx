@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { FiMoon, FiSun, FiMenu, FiX, FiDownload } from "react-icons/fi";
 import { profile } from "../data/profile.js";
 import { useActiveSection } from "../hooks/useActiveSection.js";
+import avatar from "../assets/profile.webp";
 
 const LINKS = [
   { id: "about", label: "About" },
@@ -41,7 +42,7 @@ export default function Navbar({ theme, onToggleTheme }) {
     <header className={`nav ${scrolled ? "nav--scrolled" : ""}`}>
       <div className="nav__inner container">
         <a href="#home" className="nav__logo" onClick={() => setOpen(false)}>
-          <span className="nav__logo-mark">OA</span>
+          <img className="nav__logo-mark" src={avatar} alt="" width="34" height="34" />
           <span className="nav__logo-text">owii<span className="accent">_codes</span></span>
         </a>
 

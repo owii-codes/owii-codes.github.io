@@ -22,7 +22,7 @@ export function useReveal() {
         .forEach((el) => io.observe(el));
     observe();
 
-    // Pick up elements added later (e.g. expanding "Earlier work").
+    // Pick up elements added later (e.g. expanding the Masai School bootcamp list).
     const mo = new MutationObserver(observe);
     mo.observe(document.body, { childList: true, subtree: true });
 

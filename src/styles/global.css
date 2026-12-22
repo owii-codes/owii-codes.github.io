@@ -223,8 +223,8 @@ p { margin: 0; }
 .nav__inner { height: 100%; display: flex; align-items: center; gap: 1.5rem; }
 .nav__logo { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; }
 .nav__logo-mark {
-  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px;
-  background: var(--gradient); color: #04130e; font-size: 0.85rem;
+  width: 34px; height: 34px; border-radius: 10px; object-fit: cover; flex: none;
+  padding: 2px; background: var(--gradient);
 }
 .nav__links { display: flex; align-items: center; gap: 0.25rem; margin-left: auto; }
 .nav__link {

@@ -2,7 +2,7 @@
 //
 // category: "work"     -> Professional work (featured)
 //           "personal" -> Personal products
-//           "earlier"  -> Earlier work / bootcamp builds (collapsed by default)
+//           "earlier"  -> Masai School bootcamp builds (collapsed by default)
 //
 // status:   "live" | "private" | "soon"
 // metrics:  [value, label] pairs shown as tiles — use real, verifiable numbers.
@@ -213,7 +213,7 @@ export const projects = [
     status: "live",
   },
 
-  // ─── Earlier work (2022 bootcamp builds) ────────────────────────────────
+  // ─── Masai School bootcamp (2022) ────────────────────────────────
   {
     category: "earlier",
     title: "foundit (Monster)",

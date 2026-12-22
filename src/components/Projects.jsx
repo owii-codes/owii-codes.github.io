@@ -65,7 +65,7 @@ function ProjectCard({ project }) {
           <dl className={`metrics__grid metrics__grid--${project.metrics.length}`}>
             {project.metrics.map(([value, label]) => (
               <div key={label} className="metrics__item">
-                <dt>{label}</dt>
+                <dt>{label.charAt(0).toUpperCase() + label.slice(1)}</dt>
                 <dd>{value}</dd>
               </div>
             ))}
@@ -162,8 +162,8 @@ export default function Projects() {
         <details className="earlier reveal">
           <summary>
             <span>
-              <strong>Earlier work</strong>
-              <span className="muted"> — {earlier.length} bootcamp builds from 2022</span>
+              <strong>Masai School bootcamp</strong>
+              <span className="muted"> — {earlier.length} full stack builds · 2022</span>
             </span>
             <FiChevronDown className="earlier__chevron" aria-hidden />
           </summary>
