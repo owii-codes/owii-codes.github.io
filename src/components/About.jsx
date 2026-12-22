@@ -1,4 +1,6 @@
-import { FiAward, FiBriefcase, FiExternalLink, FiMapPin, FiZap } from "react-icons/fi";
+import { FiArrowDown, FiAward, FiBriefcase, FiExternalLink, FiMapPin, FiZap } from "react-icons/fi";
+import { FaYoutube, FaInstagram } from "react-icons/fa6";
+import creator from "../assets/creator.webp";
 import { about, certifications, profile } from "../data/profile.js";
 import SectionHeader from "./SectionHeader.jsx";
 
@@ -9,10 +11,29 @@ export default function About() {
         <SectionHeader eyebrow="About" title="Engineer, builder, creator." />
 
         <div className="about__grid">
-          <div className="about__text reveal">
-            {about.map((p) => (
-              <p key={p.slice(0, 24)}>{p}</p>
-            ))}
+          <div className="about__main">
+            <div className="about__text reveal">
+              {about.map((p) => (
+                <p key={p.slice(0, 24)}>{p}</p>
+              ))}
+            </div>
+
+            <div className="card creator reveal">
+              <img src={creator} alt={`${profile.name} as @${profile.handle}, tech creator`} width="200" height="200" loading="lazy" />
+              <div className="creator__body">
+                <p className="eyebrow">Creator</p>
+                <h3>@{profile.handle}</h3>
+                <p className="muted">
+                  Short tech videos on YouTube & Instagram, and career articles on Naukri Creator Hub —
+                  for a {profile.linkedinCommunity} LinkedIn community.
+                </p>
+                <div className="creator__links">
+                  <a href={profile.socials.youtube} target="_blank" rel="noreferrer" className="icon-btn" aria-label="YouTube"><FaYoutube /></a>
+                  <a href={profile.socials.instagram} target="_blank" rel="noreferrer" className="icon-btn" aria-label="Instagram"><FaInstagram /></a>
+                  <a href="#content" className="btn btn--ghost btn--sm">See my content <FiArrowDown aria-hidden /></a>
+                </div>
+              </div>
+            </div>
           </div>
 
           <aside className="about__side">

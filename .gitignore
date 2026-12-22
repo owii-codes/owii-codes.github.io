@@ -24,3 +24,6 @@ yarn-error.log*
 
 # vite
 /dist
+
+# raw reel videos (previews live in public/reels)
+src/assets/*.mp4

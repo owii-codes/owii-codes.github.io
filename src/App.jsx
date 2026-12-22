@@ -4,6 +4,7 @@ import About from "./components/About.jsx";
 import Experience from "./components/Experience.jsx";
 import Projects from "./components/Projects.jsx";
 import Stack from "./components/Stack.jsx";
+import Content from "./components/Content.jsx";
 import GitHubActivity from "./components/GitHubActivity.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
@@ -25,6 +26,7 @@ export default function App() {
         <Experience />
         <Projects />
         <Stack />
+        <Content />
         <GitHubActivity theme={theme} />
         <Contact />
       </main>

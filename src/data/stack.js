@@ -14,6 +14,7 @@ import {
   TbApi, TbBrandReactNative, TbPrompt, TbBrandOpenai, TbBrandTwilio,
 } from "react-icons/tb";
 
+// Order matters: the first three (largest) groups share the top row.
 export const stack = [
   {
     group: "Frontend",
@@ -49,6 +50,21 @@ export const stack = [
     ],
   },
   {
+    group: "AI & Integrations",
+    items: [
+      { name: "OpenAI", icon: TbBrandOpenai },
+      { name: "Claude", icon: SiClaude },
+      { name: "LLM Integrations", icon: FaRobot },
+      { name: "Prompt Engineering", icon: TbPrompt },
+      { name: "Razorpay", icon: SiRazorpay },
+      { name: "Stripe", icon: SiStripe },
+      { name: "Twilio / WhatsApp", icon: TbBrandTwilio },
+      { name: "Shopify API", icon: SiShopify },
+      { name: "Figma", icon: SiFigma },
+      { name: "Postman", icon: SiPostman },
+    ],
+  },
+  {
     group: "Databases",
     items: [
       { name: "PostgreSQL", icon: SiPostgresql },
@@ -77,21 +93,6 @@ export const stack = [
       { name: "Expo", icon: SiExpo },
       { name: "Android Studio", icon: SiAndroidstudio },
       { name: "Xcode", icon: SiXcode },
-    ],
-  },
-  {
-    group: "AI & Integrations",
-    items: [
-      { name: "OpenAI", icon: TbBrandOpenai },
-      { name: "Claude", icon: SiClaude },
-      { name: "LLM Integrations", icon: FaRobot },
-      { name: "Prompt Engineering", icon: TbPrompt },
-      { name: "Razorpay", icon: SiRazorpay },
-      { name: "Stripe", icon: SiStripe },
-      { name: "Twilio / WhatsApp", icon: TbBrandTwilio },
-      { name: "Shopify API", icon: SiShopify },
-      { name: "Figma", icon: SiFigma },
-      { name: "Postman", icon: SiPostman },
     ],
   },
 ];
