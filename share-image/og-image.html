@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head>
+<!-- Share image (public/og-image.jpg). Open in Chrome at 1200x630, screenshot, save as JPG under 300 KB.
+     Update the numbers here when they change (e.g. years of experience). --><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1200px;height:630px;overflow:hidden;background:#0b0f14;font-family:Inter,sans-serif;color:#e6edf3;position:relative}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(148,163,184,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.07) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse 80% 80% at 40% 40%,#000 40%,transparent 100%)}
+.glow{position:absolute;width:700px;height:700px;right:-120px;top:-160px;background:radial-gradient(circle,rgba(52,211,153,.22),transparent 62%)}
+.glow2{position:absolute;width:600px;height:600px;left:-200px;bottom:-300px;background:radial-gradient(circle,rgba(34,211,238,.16),transparent 62%)}
+.strip{position:absolute;left:0;right:0;top:0;height:8px;background:linear-gradient(90deg,#34d399,#22d3ee)}
+.left{position:absolute;left:72px;top:70px;width:690px}
+.brand{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk';font-weight:700;font-size:28px}
+.brand b{color:#34d399}
+.pill{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:9px 18px;border:1px solid #2f3b4a;border-radius:999px;background:#11171f;font-size:20px;color:#cbd5e1}
+.pill i{width:10px;height:10px;border-radius:50%;background:#34d399;box-shadow:0 0 0 5px rgba(52,211,153,.18)}
+h1{margin-top:22px;font-family:'Space Grotesk';font-size:78px;line-height:1.02;letter-spacing:-2px;font-weight:700}
+h1 span{background:linear-gradient(120deg,#34d399,#22d3ee);-webkit-background-clip:text;color:transparent}
+.role{margin-top:16px;font-family:'JetBrains Mono';font-size:25px;color:#34d399}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{padding:8px 15px;border-radius:10px;background:#161e28;border:1px solid #222c38;font-size:18px;color:#cbd5e1}
+.stats{position:absolute;left:72px;bottom:56px;display:flex;gap:0;border:1px solid #222c38;border-radius:16px;background:rgba(17,23,31,.85);overflow:hidden}
+.stats div{padding:14px 26px;border-left:1px solid #222c38} .stats div:first-child{border-left:0}
+.stats b{display:block;font-family:'Space Grotesk';font-size:30px;background:linear-gradient(120deg,#34d399,#22d3ee);-webkit-background-clip:text;color:transparent}
+.stats small{font-size:15px;color:#94a3b8}
+.photo{position:absolute;right:76px;top:96px;width:340px;height:340px;padding:7px;border-radius:38px;background:linear-gradient(120deg,#34d399,#22d3ee);transform:rotate(3deg);box-shadow:0 40px 80px -30px rgba(34,211,238,.6)}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:32px;transform:rotate(-3deg)}
+.url{position:absolute;right:76px;bottom:60px;font-family:'JetBrains Mono';font-size:22px;color:#94a3b8}
+.url b{color:#e6edf3;font-weight:500}
+</style></head><body>
+<div class="grid"></div><div class="glow"></div><div class="glow2"></div><div class="strip"></div>
+<div class="left">
+  <div class="brand"><span>owii<b>_codes</b></span></div>
+  <div class="pill"><i></i>Software Engineer @ Path Saathi</div>
+  <h1>Md Owais <span>Athar</span></h1>
+  <div class="role">Full Stack · Mobile · AI Developer</div>
+  <div class="chips"><span>React</span><span>Next.js</span><span>Node.js</span><span>FastAPI</span><span>React Native</span><span>AI / LLMs</span></div>
+</div>
+<div class="photo"><img src="../src/assets/creator.webp"></div>
+<div class="stats"><div><b>4.5+</b><small>Years experience</small></div><div><b>20+</b><small>Projects shipped</small></div><div><b>7.9K+</b><small>LinkedIn community</small></div></div>
+<div class="url"><b>owii-codes.github.io</b></div>
+</body></html>
