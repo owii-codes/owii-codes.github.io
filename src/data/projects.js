@@ -83,6 +83,19 @@ const allProjects = [
     status: "live",
     org: PS,
   },
+  {
+    category: "work",
+    title: "Learning Management System",
+    subtitle: "Path Saathi LMS",
+    description:
+      "Learner dashboard for Path Saathi's courses, with NSQF-aligned courses, tests and certificates in one place. Tracks learning streaks, time invested and completion, behind the same single PathSaathi login.",
+    metrics: [["4", "learner modules"], ["NSQF", "aligned courses"], ["1", "login across Path Saathi"]],
+    stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker", "AWS EKS"],
+    image: "/projects/pathsaathi-lms.webp",
+    live: "https://lms.pathsaathi.com/",
+    status: "live",
+    org: PS,
+  },
 
   // Technocrats Horizons — Jun 2025 to Jul 2026
   {
