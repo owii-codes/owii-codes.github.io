@@ -5,6 +5,7 @@
 //           "earlier"  -> Masai School bootcamp builds (collapsed by default)
 //
 // status:   "live" | "private" | "soon"
+// hidden:   true keeps a project in this file but off the site
 // metrics:  [value, label] pairs shown as tiles — use real, verifiable numbers.
 //           metricsNote says where live figures came from.
 // image:    screenshot path (put files in public/projects/) or URL.
@@ -13,7 +14,7 @@
 const GH = "https://github.com/owii-codes";
 const PS = "Path Saathi";
 
-export const projects = [
+const allProjects = [
   // ─── Professional work ───────────────────────────────────────────────────
   // Path Saathi (Ampersand Group) — current role, Aug 2026 onwards
   {
@@ -59,6 +60,7 @@ export const projects = [
   },
   {
     category: "work",
+    hidden: true, // not launched yet — remove this line to show it again
     title: "JobPortal",
     subtitle: "Recruitment platform",
     description:
@@ -269,3 +271,5 @@ export const projects = [
     code: `${GH}/YouTube_Mini_App`,
   },
 ];
+
+export const projects = allProjects.filter((p) => !p.hidden);

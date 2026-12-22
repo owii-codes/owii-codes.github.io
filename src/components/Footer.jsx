@@ -1,15 +1,15 @@
+import { FaHeart } from "react-icons/fa6";
 import { profile } from "../data/profile.js";
 
-/* global __BUILD_DATE__ */
 export default function Footer() {
   return (
     <footer className="footer">
       <div className="container footer__inner">
-        <p>
-          © {new Date().getFullYear()} {profile.name} · <span className="mono">@{profile.handle}</span>
+        <p className="footer__made">
+          Made with <FaHeart className="footer__heart" aria-label="love" /> by Owais
         </p>
         <p className="muted">
-          Built with React & Vite · Updated {__BUILD_DATE__}
+          © {new Date().getFullYear()} · <span className="mono">@{profile.handle}</span>
         </p>
       </div>
     </footer>

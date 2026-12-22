@@ -197,7 +197,7 @@ p { margin: 0; }
    Sections
    ========================================================================== */
 .section { padding-block: clamp(3.5rem, 7vw, 5.5rem); }
-.section-header { max-width: 640px; margin-bottom: 2.25rem; }
+.section-header { margin-bottom: 2.25rem; }
 .eyebrow {
   font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.12em;
   text-transform: uppercase; color: var(--accent); margin-bottom: 0.75rem;
@@ -500,7 +500,11 @@ p { margin: 0; }
    Footer & misc
    ========================================================================== */
 .footer { border-top: 1px solid var(--border); padding-block: 2rem; font-size: 0.9rem; }
-.footer__inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.footer__inner { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; text-align: center; }
+.footer__made { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; }
+.footer__heart { color: #ef4444; vertical-align: -0.15em; margin-inline: 0.15rem; animation: beat 1.6s ease-in-out infinite; }
+@keyframes beat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.2); } 30% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .footer__heart { animation: none; } }
 
 .to-top {
   position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 40;
