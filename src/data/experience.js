@@ -52,6 +52,8 @@ export const experience = [
     period: "Jan 2022 — Jan 2023",
     points: [
       "Intensive full stack MERN program — 4 collaborative and 4 individual projects, 20+ mini projects.",
+      "Built clones of foundit, Urban Company, Fraazo, Shine and Overstock in 5-day sprints, solo and in teams of up to 6.",
+      "Earned Masai's Concept Explainer Marathon and Node Package Manager certifications.",
     ],
   },
   {
@@ -60,7 +62,11 @@ export const experience = [
     org: "Dish TV",
     place: "Freelance, Remote",
     period: "Apr 2021 — Jan 2022",
-    points: ["Resolved customer queries in real time with a 90% CSAT score."],
+    points: [
+      "Resolved customer queries in real time with a 90% CSAT score.",
+      "Handled subscriber questions on recharges, packs and set-top box issues over calls and chat.",
+      "Built the communication and problem-solving habits I now use with clients and stakeholders.",
+    ],
   },
   {
     type: "education",
@@ -68,7 +74,11 @@ export const experience = [
     org: "Indo Danish Tool Room",
     place: "Jamshedpur",
     period: "Jul 2018 — Jan 2019",
-    points: ["Selected through the Jharkhand Skill Development Mission Society (JSDMS)."],
+    points: [
+      "Selected through the Jharkhand Skill Development Mission Society (JSDMS).",
+      "Trained in inspection methods and quality control for precision manufacturing.",
+      "Hands-on practice with measuring instruments such as vernier calipers, micrometers and gauges.",
+    ],
   },
   {
     type: "education",
@@ -76,6 +86,10 @@ export const experience = [
     org: "GL Bajaj Institute of Technology & Management",
     place: "Greater Noida",
     period: "Aug 2013 — Jun 2017",
-    points: ["Graduated with 75.92%."],
+    points: [
+      "Graduated with 75.92%.",
+      "Studied thermodynamics, manufacturing processes, machine design and engineering drawing.",
+      "Built the analytical, problem-solving foundation that carried into software engineering.",
+    ],
   },
 ];

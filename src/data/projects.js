@@ -64,7 +64,7 @@ const allProjects = [
     subtitle: "Recruitment platform",
     description:
       "Job portal in the Path Saathi ecosystem, with separate candidate and recruiter workflows — profiles, job postings and applications — built on the same Next.js and FastAPI stack as the main platform.",
-    metrics: [["2", "user roles"]],
+    metrics: [["2", "user roles"], ["3", "core workflows"], ["1", "shared Path Saathi stack"]],
     stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
     image: "/projects/pathsaathi-jobs.webp",
     status: "soon",
