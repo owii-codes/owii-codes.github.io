@@ -4,204 +4,153 @@
 <meta charset="utf-8" />
 <title>Md Owais Athar - Resume</title>
 <!--
-  Source for public/resume/Md-Owais-Athar-Resume.pdf (must stay ONE A4 page).
+  Source for the resume the portfolio serves (must stay ONE A4 page):
+  public/resume/Md-Owais-Athar-Resume.pdf and public/resume/Md-Owais-Athar-Resume.html.
+  Plain single column for job portals and ATS parsers: standard section names,
+  text in reading order, full link addresses, no icons, columns or colours that matter.
+  Every web link opens in a new tab. Earlier versions are on the resume_version branch.
   Rebuild: node resume/build.mjs   - it prints how much of the page is used.
 -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <style>
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body { width: 210mm; height: 297mm; overflow: hidden; font-family: Inter, "Segoe UI", Arial, sans-serif; font-size: 8pt; line-height: 1.39; color: #1f2937; }
-  a { color: inherit; text-decoration: none; }
-  b { font-weight: 700; color: #0f1f33; }
+  body { width: 210mm; padding: 6.5mm 11mm 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.4pt; line-height: 1.245; color: #111; }
+  a { color: #1a4fa0; text-decoration: none; }
+  b { font-weight: 700; }
 
-  :root { --navy: #14304f; --navy-2: #1d4570; --accent: #0e9f8a; --muted: #5b6676; --line: #d6dde6; --side: #f1f5f9; }
+  h1 { font-size: 18pt; line-height: 1.1; }
+  .headline { margin-top: 0.8mm; font-size: 9.6pt; font-weight: 700; color: #1d3f66; }
+  .contact { margin-top: 1mm; font-size: 8.4pt; }
 
-  /* Header */
-  header { background: var(--navy); color: #fff; padding: 6mm 9mm 5mm; position: relative; }
-  header::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1.2mm; background: linear-gradient(90deg, #34d399, #22d3ee); }
-  .top { display: flex; justify-content: space-between; align-items: flex-end; gap: 4mm; }
-  h1 { font-size: 21pt; font-weight: 800; letter-spacing: -0.3pt; line-height: 1; }
-  .headline { margin-top: 1.4mm; font-size: 7.9pt; font-weight: 600; letter-spacing: 1pt; text-transform: uppercase; color: #9fd8cf; }
-  .contact { text-align: right; font-size: 7.9pt; line-height: 1.55; color: #dbe7f3; }
-  .links { display: flex; flex-wrap: wrap; gap: 1.4mm; margin-top: 2.6mm; }
-  .links a { padding: 0.5mm 2.2mm; border: 1px solid rgba(255,255,255,.3); border-radius: 99px; font-size: 7.1pt; color: #e6eef7; }
+  h2 { margin: 2mm 0 0.9mm; padding-bottom: 0.5mm; border-bottom: 1px solid #333; font-size: 9.6pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5pt; color: #1d3f66; }
 
-  /* Columns */
-  .cols { display: grid; grid-template-columns: 61mm 1fr; height: calc(297mm - var(--header-h, 31mm)); }
-  aside { background: var(--side); border-right: 1px solid var(--line); padding: 3.6mm 5mm 2mm 6mm; }
-  main { padding: 3.6mm 8mm 2mm 5.5mm; }
-
-  h2 { font-size: 7.9pt; font-weight: 800; letter-spacing: 1.1pt; text-transform: uppercase; color: var(--navy); padding-bottom: 0.9mm; border-bottom: 1.2pt solid var(--navy); margin: 3.2mm 0 1.8mm; }
-  aside h2:first-child, main h2:first-child { margin-top: 0; }
-
-  /* Sidebar */
-  .skill { margin-bottom: 1.5mm; }
-  .skill dt { font-size: 7.2pt; font-weight: 700; color: var(--navy-2); text-transform: uppercase; letter-spacing: 0.5pt; }
-  .skill dd { font-size: 7.8pt; color: #273445; }
-  .item { margin-bottom: 1.7mm; }
-  .item b { display: block; font-size: 7.9pt; }
-  .item small { display: block; font-size: 7.4pt; color: var(--muted); line-height: 1.3; }
-  .item .date { color: var(--accent); font-weight: 600; }
-  .cert { padding-left: 2mm; border-left: 1.2pt solid var(--accent); margin-bottom: 1.3mm; }
-  .cert b, .cert small { display: block; }
-  .cert b { font-size: 7.9pt; }
-  .cert small { font-size: 7.3pt; color: var(--muted); }
-
-  /* Main */
-  .summary { color: #2b3645; text-align: justify; }
-  .job { margin-bottom: 2.1mm; }
-  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 2mm; }
-  .head h4 { font-size: 8.5pt; font-weight: 700; color: #0f1f33; }
-  .head h4 .org { font-weight: 600; color: var(--accent); }
-  .live { font-size: 6.8pt; font-weight: 700; color: var(--accent); margin-left: 0.8mm; }
-  .period { flex: none; font-size: 6.9pt; font-weight: 700; color: var(--navy-2); background: #e3ecf6; padding: 0.3mm 1.8mm; border-radius: 99px; white-space: nowrap; }
-  .stack { font-size: 6.9pt; font-style: italic; color: var(--muted); }
-  ul { margin-top: 0.6mm; padding-left: 3.3mm; }
-  li { margin-bottom: 0.35mm; padding-left: 0.4mm; }
-  li::marker { color: var(--accent); }
-  .proj { margin-bottom: 1.6mm; }
-  .proj .head h4 { font-size: 8pt; }
-  .proj p.desc { margin-top: 0.3mm; }
-  .more { margin-top: 0.4mm; padding-top: 1.2mm; border-top: 1px dashed var(--line); font-size: 7.6pt; color: #2b3645; }
-  .more a b { color: var(--accent); }
+  .skills p { margin-bottom: 0.3mm; }
+  .row { display: flex; justify-content: space-between; gap: 3mm; }
+  .row .when { flex: none; font-weight: 700; }
+  .job { margin-bottom: 1.3mm; }
+  .job .row b { font-size: 9pt; }
+  ul { margin-top: 0.4mm; padding-left: 4.4mm; }
+  li { margin-bottom: 0.15mm; }
+  .proj { margin-bottom: 1mm; }
+  .proj .tech { color: #333; }
+  .edu p, .certs p { margin-bottom: 0.4mm; }
+  .nw { white-space: nowrap; }
+  /* Viewing in a browser tab: show the page as a sheet of paper. Print/PDF is unaffected. */
+  @media screen {
+    html { background: #e5e7eb; }
+    body { margin: 24px auto; min-height: 297mm; background: #fff; box-shadow: 0 4px 24px rgba(0,0,0,.15); }
+  }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="top">
-    <div>
-      <h1>Md Owais Athar</h1>
-      <p class="headline">Software Engineer &middot; Full Stack, Mobile &amp; AI &middot; 4.5+ Years Experience</p>
-    </div>
-    <div class="contact">
-      <a href="tel:+918510805467">+91-8510805467</a><br />
-      <a href="mailto:owais.athar.8092@gmail.com">owais.athar.8092@gmail.com</a><br />
-      Hyderabad, India
-    </div>
-  </div>
-  <div class="links">
-    <a href="https://owii-codes.github.io">Portfolio &middot; owii-codes.github.io</a>
-    <a href="https://www.linkedin.com/in/owii-codes/">LinkedIn &middot; 7.9K+</a>
-    <a href="https://github.com/owii-codes">GitHub</a>
-    <a href="https://www.naukri.com/minis/profile-pid-690373ed5132510023ec5929">Naukri Creator</a>
-    <a href="https://www.youtube.com/@owii_codes">YouTube</a>
-    <a href="https://www.instagram.com/owii_codes">Instagram &middot; @owii_codes</a>
-  </div>
-</header>
+<h1>Md Owais Athar</h1>
+<p class="headline">Software Engineer | Full Stack, Mobile &amp; AI Developer | 4.5+ Years Experience</p>
+<p class="contact">
+  Hyderabad, India | +91-8510805467 | <a href="mailto:owais.athar.8092@gmail.com">owais.athar.8092@gmail.com</a><br />
+  Portfolio: <a href="https://owii-codes.github.io" target="_blank" rel="noopener noreferrer">owii-codes.github.io</a> |
+  LinkedIn: <a href="https://www.linkedin.com/in/owii-codes/" target="_blank" rel="noopener noreferrer">linkedin.com/in/owii-codes</a> |
+  GitHub: <a href="https://github.com/owii-codes" target="_blank" rel="noopener noreferrer">github.com/owii-codes</a> |
+  YouTube: <a href="https://www.youtube.com/@owii_codes" target="_blank" rel="noopener noreferrer">youtube.com/@owii_codes</a>
+</p>
 
-<div class="cols">
-  <aside>
-    <h2>Skills</h2>
-    <dl>
-      <div class="skill"><dt>Languages</dt><dd>JavaScript, TypeScript, Python, PHP, SQL</dd></div>
-      <div class="skill"><dt>Frontend</dt><dd>React.js, Next.js, Redux, Zustand, TanStack Query, Tailwind CSS, shadcn/ui, Material UI, Chakra UI, HTML5/CSS3</dd></div>
-      <div class="skill"><dt>Backend</dt><dd>Node.js, Express.js, FastAPI, SQLAlchemy, Laravel, REST APIs, GraphQL, WebSockets, JWT, RBAC, OAuth 2.0, Webhooks</dd></div>
-      <div class="skill"><dt>Databases</dt><dd>PostgreSQL, MongoDB, MySQL, Supabase, Firebase, SQLite, Drizzle ORM</dd></div>
-      <div class="skill"><dt>AI / LLM</dt><dd>OpenAI, Claude, LLM Integrations, Prompt Engineering, AI Chatbots, Google AI Studio</dd></div>
-      <div class="skill"><dt>Cloud &amp; DevOps</dt><dd>AWS (EKS, S3), Docker, Azure DevOps, CI/CD, Vercel, Git</dd></div>
-      <div class="skill"><dt>Integrations</dt><dd>Razorpay, Stripe, Shiprocket, Twilio, WhatsApp API, SendGrid, Shopify API</dd></div>
-      <div class="skill"><dt>Mobile &amp; Tools</dt><dd>React Native, Expo, Android Studio, Xcode, Postman, Swagger, Figma</dd></div>
-    </dl>
+<h2>Summary</h2>
+<p>
+  Software Engineer with <b>4.5+ years of experience</b>, including <b>3.5+ years building production software</b> for web, mobile and AI. At <b>Path Saathi (Ampersand Group)</b> I build and run government-backed skilling and hiring platforms: I built the <b>PathSaathi platform</b> and <b>AI voice interviews</b> end to end, shipped <b>ERP modules used in 5 skill centres</b> and <b>cut live Job Drive production issues by <span class="nw">85-90%</span></b>. Earlier: AI SaaS, <span class="nw">e-commerce</span>, LMS and cross-platform apps in MERN and React Native. Tech content creator (@owii_codes), 7.9K+ on LinkedIn.
+</p>
 
-    <h2>Education</h2>
-    <div class="item"><b>Full Stack Web Development</b><small>Masai School, Bengaluru</small><small class="date">Jan 2022 - Jan 2023</small></div>
-    <div class="item"><b>B.Tech, Mechanical Engineering</b><small>GL Bajaj Institute of Technology &amp; Management</small><small class="date">2013 - 2017 &middot; 75.92%</small></div>
-    <div class="item"><b>Inspection &amp; Quality Control</b><small>Indo Danish Tool Room, Jamshedpur</small><small class="date">Jul 2018 - Jan 2019</small></div>
-    <div class="item"><b>Intermediate, Science (CBSE)</b><small>Subhash Public School, Giridih</small><small class="date">2012 &middot; 91%</small></div>
-
-    <h2>Certifications</h2>
-    <div class="cert"><b>AI For Business Leaders</b><small>Outskill</small></div>
-    <div class="cert"><b>Google Cloud - AI Edition</b><small>Google Cloud Technical Series</small></div>
-    <div class="cert"><b>Introduction to Artificial Intelligence</b><small>SkillUp / Simplilearn</small></div>
-    <div class="cert"><b>Concept Explainer Marathon</b><small>Masai School</small></div>
-    <div class="cert"><b>Node Package Manager</b><small>Masai School</small></div>
-    <div class="cert"><b>Industrial Safety for Engineers</b><small>Tata Power</small></div>
-  </aside>
-
-  <main>
-    <h2>Profile Summary</h2>
-    <p class="summary">
-      Software Engineer with <b>4.5+ years of experience</b>, including <b>3.5+ years building production software</b> across web, mobile and AI.
-      At <b>Path Saathi (Ampersand Group)</b> I build government-backed skilling, ERP, LMS, job and AI interview platforms with Next.js, FastAPI,
-      PostgreSQL and AWS EKS. Strong in MERN and React Native, LLM integrations and payment, shipping and messaging integrations;
-      shipped 20+ products, including 10+ Android and iOS apps. Tech creator @owii_codes with a 7.9K+ LinkedIn community.
-    </p>
-
-    <h2>Work Experience</h2>
-    <div class="job">
-      <div class="head"><h4>Software Engineer &middot; <span class="org">Path Saathi (Ampersand Group), Hyderabad</span></h4><span class="period">Aug 2026 - Present</span></div>
-      <ul>
-        <li>Build government-backed platforms: the Path Saathi platform, an <b>ERP for MSSDS (MIDC &amp; MSBTE)</b>, the <b>LMS</b>, <b>AI Skill Passport</b> interviews, <b>Job Drive</b> and <b>JobPortal</b>.</li>
-        <li>Design frontend and backend services with Next.js, React, Python/FastAPI, PostgreSQL and GraphQL; ship on Docker and AWS EKS via Azure DevOps.</li>
-        <li>Integrate AI/LLM capabilities into LMS, ERP and job products.</li>
-      </ul>
-    </div>
-    <div class="job">
-      <div class="head"><h4>MERN Full Stack Developer &middot; <span class="org">Technocrats Horizons, Hyderabad</span></h4><span class="period">Jun 2025 - Jul 2026</span></div>
-      <ul>
-        <li>Led end-to-end delivery of e-commerce, LMS and AI SaaS platforms (ThreeView AI, Nippon Ply, Team Hub) with MERN and React Native.</li>
-        <li>Integrated LLMs, prompt engineering and AI automation, <b>cutting manual content effort by ~50%</b>.</li>
-        <li>Built Razorpay, Stripe, Shiprocket, Twilio, WhatsApp and SendGrid integrations; owned RBAC, CI/CD and performance; mentored juniors.</li>
-      </ul>
-    </div>
-    <div class="job">
-      <div class="head"><h4>Full Stack MERN, iOS &amp; Android Developer &middot; <span class="org">Explore &amp; Do Technologies</span></h4><span class="period">May 2023 - May 2025</span></div>
-      <ul>
-        <li>Shipped <b>15 products end to end: 5 web platforms, 5 Android and 5 iOS apps</b>, owning the full SDLC.</li>
-        <li>Built React Native apps from one codebase for Android and iOS, with REST APIs and auth in Node.js/Express and PHP/Laravel.</li>
-      </ul>
-    </div>
-    <div class="job">
-      <div class="head"><h4>Customer Executive &middot; <span class="org">Dish TV (Remote)</span></h4><span class="period">Apr 2021 - Jan 2022</span></div>
-      <ul><li>Resolved subscriber queries in real time with a <b>90% CSAT score</b>.</li></ul>
-    </div>
-
-    <h2>Key Projects</h2>
-    <div class="proj">
-      <div class="head"><h4><a href="https://pathsaathi.com">PathSaathi - Skilling Platform<span class="live">&#8599; Live</span></a></h4><span class="period">Path Saathi</span></div>
-      <p class="stack">Next.js &middot; TypeScript &middot; FastAPI &middot; PostgreSQL &middot; Docker &middot; AWS EKS</p>
-      <p class="desc">Courses, Skill Development Centres, placements and a learner's Skill Passport: <b>8,370+ students, 75 hiring partners, 62 courses</b>.</p>
-    </div>
-    <div class="proj">
-      <div class="head"><h4><a href="https://midcerp.pathsaathi.com/">MIDC &amp; MSBTE ERP<span class="live">&#8599; Live</span></a></h4><span class="period">Path Saathi</span></div>
-      <p class="stack">Next.js 15 &middot; React 19 &middot; TanStack Query &middot; Zustand &middot; FastAPI &middot; PostgreSQL</p>
-      <p class="desc">ERP for MSSDS across <b>5 skill centres and 10+ modules</b>: enrolments, attendance, admissions, live dashboards and leaderboards.</p>
-    </div>
-    <div class="proj">
-      <div class="head"><h4><a href="https://ai-interview.pathsaathi.com/">AI Skill Passport - AI Voice Interviews<span class="live">&#8599; Live</span></a></h4><span class="period">Path Saathi</span></div>
-      <p class="stack">Next.js &middot; TypeScript &middot; Drizzle ORM &middot; PostgreSQL &middot; OpenAI &middot; AWS S3</p>
-      <p class="desc">An AI host asks questions aloud; candidates answer on camera, timed, with live speech-to-text.</p>
-    </div>
-    <div class="proj">
-      <div class="head"><h4><a href="https://lms.pathsaathi.com/">LMS<span class="live">&#8599; Live</span></a> &amp; <a href="https://jobs.pathsaathi.com/">Job Drive<span class="live">&#8599; Live</span></a></h4><span class="period">Path Saathi</span></div>
-      <p class="desc">NSQF-aligned courses, tests and certificates on one login; hiring drives across Maharashtra with <b>336 companies and 100% verified employers</b>.</p>
-    </div>
-    <div class="proj">
-      <div class="head"><h4><a href="https://threeview.ai">ThreeView AI - 3D Product Visualization SaaS<span class="live">&#8599; Live</span></a></h4><span class="period">Technocrats</span></div>
-      <p class="stack">React &middot; TypeScript &middot; Node.js &middot; Express &middot; Supabase &middot; AWS &middot; AI/LLM</p>
-      <p class="desc">Shopify/WooCommerce sync and AI 2D-to-3D via Tripo AI: <b>70% faster product setup, 60% faster 3D content, 50% less manual ops</b>.</p>
-    </div>
-    <div class="proj">
-      <div class="head"><h4>Nippon Ply - Multi-Vendor E-Commerce</h4><span class="period">Technocrats</span></div>
-      <p class="stack">React &middot; TypeScript &middot; Node.js &middot; MongoDB &middot; Razorpay &middot; Shiprocket &middot; JWT &middot; RBAC</p>
-      <p class="desc"><b>10,000+ products</b>, vendor onboarding and settlements; <b>30% fewer payment issues, 40% better fulfilment</b>.</p>
-    </div>
-    <div class="proj">
-      <div class="head"><h4>Team Hub - AI-Powered LMS</h4><span class="period">Technocrats</span></div>
-      <p class="stack">React &middot; TypeScript &middot; Node.js &middot; MongoDB &middot; AWS &middot; AI/LLM</p>
-      <p class="desc">LLM recommendations and chatbot help: <b>50% less manual content work, 40% faster APIs, 35% higher engagement</b>.</p>
-    </div>
-    <p class="more"><b>Personal:</b> Infographic AI Studio (AI infographics, 3 providers), LinkLens (URL analytics), Multi URL Request Tester, Offline Billing Pro and more on <a href="https://owii-codes.github.io/#projects"><b>owii-codes.github.io</b></a></p>
-  </main>
+<h2>Technical Skills</h2>
+<div class="skills">
+  <p><b>Languages:</b> JavaScript, TypeScript, Python, PHP, SQL</p>
+  <p><b>Frontend:</b> React.js, Next.js, Redux, Zustand, TanStack Query, Tailwind CSS, shadcn/ui, Material UI, Chakra UI, HTML5, CSS3</p>
+  <p><b>Backend:</b> Node.js, Express.js, FastAPI, SQLAlchemy, Laravel, REST APIs, GraphQL, WebSockets, JWT, RBAC, OAuth 2.0, Webhooks</p>
+  <p><b>Databases:</b> PostgreSQL, MongoDB, MySQL, Supabase, Firebase, SQLite, Drizzle ORM</p>
+  <p><b>AI / LLM:</b> OpenAI, Claude, LLM Integrations, Prompt Engineering, AI Chatbots, Google AI Studio</p>
+  <p><b>Cloud &amp; DevOps:</b> AWS (EKS, S3), Docker, Azure DevOps, CI/CD, Vercel, Git</p>
+  <p><b>Integrations:</b> Razorpay, Stripe, Shiprocket, Twilio, WhatsApp API, SendGrid, Shopify API</p>
+  <p><b>Mobile &amp; Tools:</b> React Native, Expo, Android Studio, Xcode, Postman, Swagger, Figma</p>
 </div>
-<script>
-  // Columns fill exactly the space under the header.
-  document.documentElement.style.setProperty("--header-h", document.querySelector("header").offsetHeight + "px");
-</script>
+
+<h2>Work Experience</h2>
+<div class="job">
+  <div class="row"><b>Software Engineer, Path Saathi (Ampersand Group), Hyderabad</b><span class="when">Aug 2026 - Present</span></div>
+  <ul>
+    <li>Built the PathSaathi platform end to end as the learner's entry point, connected to the AI Skill Passport, LMS and Job Drive: completing one step unlocks the next.</li>
+    <li>Built and tested the AI Skill Passport voice interviews end to end, and made them consistent: <span class="nw">re-asks</span> missing answers, handles long answers, repeats questions on request and covers wider topics.</li>
+    <li>Shipped the course and attendance modules of the MSSDS ERP (MIDC &amp; MSBTE), used across 5 skill centres: course creation, sessions for theory, practicals, industrial visits and guest lectures, and attendance for several same-day sessions in one step.</li>
+    <li>Run production for 5 live Job Drives a month, cutting production issues by <span class="nw">85-90%</span>.</li>
+  </ul>
+</div>
+<div class="job">
+  <div class="row"><b>MERN Full Stack Developer, Technocrats Horizons, Hyderabad</b><span class="when">Jun 2025 - Jul 2026</span></div>
+  <ul>
+    <li>Built ThreeView AI, Nippon Ply and Team Hub with MERN and React Native, including REST APIs, database schemas, JWT/RBAC auth and admin dashboards.</li>
+    <li>Integrated Razorpay, Stripe, Shiprocket, Twilio, WhatsApp, SendGrid and LLM features (prompt engineering, recommendations, chatbots), and led and mentored junior developers.</li>
+  </ul>
+</div>
+<div class="job">
+  <div class="row"><b>Full Stack MERN, iOS &amp; Android Developer, Explore &amp; Do Technologies</b><span class="when">May 2023 - May 2025</span></div>
+  <ul>
+    <li>Delivered cross-platform websites and mobile apps for Android and iOS across the full SDLC: requirements, design, development, testing and deployment.</li>
+    <li>Built the apps in React Native from one codebase, with REST APIs, auth and integrations in Node.js/Express and PHP/Laravel, plus performance tuning and code reviews.</li>
+  </ul>
+</div>
+<div class="job">
+  <div class="row"><b>Customer Executive, Dish TV (Remote)</b><span class="when">Apr 2021 - Jan 2022</span></div>
+  <ul>
+    <li>Resolved subscriber queries in real time with a 90% CSAT score.</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+<div class="proj">
+  <p><b>PathSaathi - Skilling Platform</b> | Path Saathi | <a href="https://pathsaathi.com" target="_blank" rel="noopener noreferrer">pathsaathi.com</a> | <span class="tech">Next.js, TypeScript, FastAPI, PostgreSQL, Docker, AWS EKS</span></p>
+  <ul>
+    <li>Built end to end: courses, Skill Development Centres, placements and the learner's Skill Passport.</li>
+    <li>Serves 8,370+ students, 75 hiring partners and 62 courses, and moves learners on to the AI Skill Passport, LMS and Job Drive.</li>
+  </ul>
+</div>
+<div class="proj">
+  <p><b>AI Skill Passport - AI Voice Interviews</b> | Path Saathi | <a href="https://ai-interview.pathsaathi.com/" target="_blank" rel="noopener noreferrer">ai-interview.pathsaathi.com</a> | <span class="tech">Next.js, TypeScript, Drizzle ORM, PostgreSQL, OpenAI, AWS S3</span></p>
+  <ul>
+    <li>An AI host asks questions aloud, and candidates answer on camera with live <span class="nw">speech-to-text</span>.</li>
+    <li>Tested end to end and fixed 5 interview-flow issues, from skipped answers to one-topic question sets.</li>
+  </ul>
+</div>
+<div class="proj">
+  <p><b>Job Drive - Live Hiring Drives</b> | Path Saathi | <a href="https://jobs.pathsaathi.com/" target="_blank" rel="noopener noreferrer">jobs.pathsaathi.com</a> | <span class="tech">Next.js, TypeScript, Tailwind CSS, FastAPI, PostgreSQL, Docker</span></p>
+  <ul>
+    <li>Monitor 5 live hiring drives a month, tracking workflow, students, HR and interviews in real time and fixing issues as they happen.</li>
+    <li>Cut production issues by <span class="nw">85-90%</span> by reworking the workflow around real drive scenarios, so drives now run without disruption.</li>
+  </ul>
+</div>
+<div class="proj">
+  <p><b>ThreeView AI - 3D Product Visualization SaaS</b> | Technocrats Horizons | <a href="https://threeview.ai" target="_blank" rel="noopener noreferrer">threeview.ai</a> | <span class="tech">React, TypeScript, Node.js, Express, Supabase, AWS, JWT, AI/LLM</span></p>
+  <ul>
+    <li>Built product onboarding by manual entry, URL import and Shopify/WooCommerce sync, cutting setup time by 70%.</li>
+    <li>Added GLB uploads and AI 2D-to-3D via Tripo AI (60% faster 3D content), plus subscriptions and payments (50% less manual work).</li>
+  </ul>
+</div>
+<div class="proj">
+  <p><b>Nippon Ply - Multi-Vendor E-Commerce</b> | Technocrats Horizons | <span class="tech">React, TypeScript, Node.js, MongoDB, Razorpay, Shiprocket, JWT, RBAC</span></p>
+  <ul>
+    <li>Built vendor onboarding, a 10,000+ product catalog, checkout and settlements.</li>
+    <li>Integrated Razorpay refunds and reconciliation (30% fewer payment issues) and Shiprocket shipping automation (40% better fulfilment).</li>
+  </ul>
+</div>
+
+<h2>Education</h2>
+<div class="edu">
+  <div class="row"><span><b>Full Stack Web Development</b>, Masai School, Bengaluru</span><span class="when">Jan 2022 - Jan 2023</span></div>
+  <div class="row"><span><b>B.Tech, Mechanical Engineering</b>, GL Bajaj Institute of Technology &amp; Management (75.92%)</span><span class="when">2013 - 2017</span></div>
+  <div class="row"><span><b>Inspection &amp; Quality Control</b>, Indo Danish Tool Room, Jamshedpur</span><span class="when">Jul 2018 - Jan 2019</span></div>
+  <div class="row"><span><b>Intermediate, Science (CBSE)</b>, Subhash Public School, Giridih (91%)</span><span class="when">2012</span></div>
+</div>
+
+<h2>Certifications</h2>
+<div class="certs">
+  <p><a href="https://drive.google.com/file/d/1L9Gvq1x0YH_O2Mzgrt-2sMo7BeGKyuHZ/view?usp=sharing" target="_blank" rel="noopener noreferrer">AI For Business Leaders (Outskill)</a> | <a href="https://drive.google.com/file/d/1P-sqhDA-VTFNqq4b7gMiZT0j-NSzs0PS/view?usp=sharing" target="_blank" rel="noopener noreferrer">Google Cloud - AI Edition (Google Cloud Technical Series)</a> | <a href="https://drive.google.com/file/d/1U_KehLOlbyczhR5bUw5qBno3NjML70Ck/view?usp=sharing" target="_blank" rel="noopener noreferrer">Introduction to Artificial Intelligence (SkillUp / Simplilearn)</a> | <a href="https://drive.google.com/file/d/1Wdnl1BpA8M1ywritxqwHqvTdj9zxLs5O/view?usp=sharing" target="_blank" rel="noopener noreferrer">Concept Explainer Marathon (Masai School)</a> | <a href="https://drive.google.com/file/d/1jRIJFl_GdY-FuJ65yUphBzwSKr3M3lhp/view?usp=sharing" target="_blank" rel="noopener noreferrer">Node Package Manager (Masai School)</a> | <a href="https://drive.google.com/file/d/1IWFqjrZL_a4EjCm-tNueCVnSfQjEZmjj/view?usp=sharing" target="_blank" rel="noopener noreferrer">Industrial Safety for Engineers (Tata Power)</a></p>
+</div>
+
 </body>
 </html>

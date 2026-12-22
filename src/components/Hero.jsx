@@ -1,4 +1,4 @@
-import { FiArrowRight, FiDownload, FiMapPin } from "react-icons/fi";
+import { FiArrowRight, FiFileText, FiMapPin } from "react-icons/fi";
 import { profile, stats } from "../data/profile.js";
 import Typewriter from "./Typewriter.jsx";
 import Socials from "./Socials.jsx";
@@ -29,8 +29,8 @@ export default function Hero() {
             <a href="#projects" className="btn btn--primary">
               View my work <FiArrowRight aria-hidden />
             </a>
-            <a href={profile.resume} download className="btn btn--ghost">
-              <FiDownload aria-hidden /> Download resume
+            <a href={profile.resumePage} target="_blank" rel="noopener noreferrer" className="btn btn--ghost">
+              <FiFileText aria-hidden /> View resume
             </a>
           </div>
 

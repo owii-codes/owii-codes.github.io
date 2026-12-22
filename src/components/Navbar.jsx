@@ -65,7 +65,7 @@ export default function Navbar({ theme, onToggleTheme }) {
           <a
             className="btn btn--primary btn--sm nav__resume"
             href={profile.resume}
-            download
+            download="Md-Owais-Athar-Resume.pdf"
             onClick={() => setOpen(false)}
           >
             <FiDownload aria-hidden /> Resume

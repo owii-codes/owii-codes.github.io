@@ -19,7 +19,7 @@ npm run dev        # http://localhost:4000
 | Jobs & education timeline | `src/data/experience.js` |
 | Projects (professional, personal, earlier work) | `src/data/projects.js` |
 | Tech stack | `src/data/stack.js` |
-| Resume PDF | replace `public/Md-Owais-Athar-Resume.pdf` (keep the name) |
+| Resume | edit `resume/resume.html`, then run `node resume/build.mjs` (writes `public/resume/Md-Owais-Athar-Resume.pdf` and `.html`). Older versions are on the `resume_version` branch |
 | Project screenshots | add to `public/projects/` and set `image: "/projects/<file>"` |
 
 ## Deploy

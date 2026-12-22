@@ -41,7 +41,10 @@ export const profile = {
   phone: "+91 85108 05467",
   phoneHref: "tel:+918510805467",
   whatsapp: "https://wa.me/918510805467",
-  resume: "/Md-Owais-Athar-Resume.pdf",
+  // One resume everywhere: the PDF is downloaded from the navbar, the same resume
+  // as a web page opens in a new tab from the hero. Source: resume/resume.html
+  resume: "/resume/Md-Owais-Athar-Resume.pdf",
+  resumePage: "/resume/Md-Owais-Athar-Resume.html",
 
   socials: {
     github: "https://github.com/owii-codes",
