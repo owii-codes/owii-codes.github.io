@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light only" />
+  <title>New portfolio message</title>
+</head>
+<body style="margin:0; padding:0; background-color:#eef2f5;">
+  <!-- Inbox preview line -->
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0;">
+    {{user_name}} sent you a message from owii-codes.github.io
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#eef2f5;">
+    <tr>
+      <td align="center" style="padding:32px 12px;">
+
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%; max-width:600px; background-color:#ffffff; border-radius:16px; overflow:hidden; box-shadow:0 8px 30px rgba(15,23,42,0.08);">
+
+          <!-- Gradient strip -->
+          <tr>
+            <td height="6" style="height:6px; line-height:6px; font-size:0; background-color:#10b981; background-image:linear-gradient(90deg,#34d399,#22d3ee);">&nbsp;</td>
+          </tr>
+
+          <!-- Header -->
+          <tr>
+            <td style="background-color:#0b0f14; padding:28px 32px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:20px; font-weight:700; color:#e6edf3; letter-spacing:-0.2px;">
+                    owii<span style="color:#34d399;">_codes</span>
+                  </td>
+                  <td align="right" style="font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+                    <span style="display:inline-block; padding:6px 12px; border-radius:999px; background-color:#11281f; color:#34d399; font-size:12px; font-weight:600;">&#9679;&nbsp; New message</span>
+                  </td>
+                </tr>
+              </table>
+              <h1 style="margin:22px 0 6px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:26px; line-height:1.25; font-weight:700; color:#ffffff;">
+                Someone reached out from your portfolio
+              </h1>
+              <p style="margin:0; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:14px; line-height:1.6; color:#94a3b8;">
+                Sent through the contact form on owii-codes.github.io
+              </p>
+            </td>
+          </tr>
+
+          <!-- Sender -->
+          <tr>
+            <td style="padding:28px 32px 8px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f7f9fb; border:1px solid #e2e8f0; border-radius:12px;">
+                <tr>
+                  <td style="padding:18px 20px;">
+                    <p style="margin:0 0 4px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:11px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:#64748b;">From</p>
+                    <p style="margin:0 0 2px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:18px; font-weight:700; color:#0f172a;">{{user_name}}</p>
+                    <a href="mailto:{{user_email}}" style="font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:15px; color:#0891b2; text-decoration:none;">{{user_email}}</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Message -->
+          <tr>
+            <td style="padding:20px 32px 8px;">
+              <p style="margin:0 0 10px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:11px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:#64748b;">Message</p>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td width="4" style="width:4px; background-color:#10b981; background-image:linear-gradient(180deg,#34d399,#22d3ee); border-radius:4px;">&nbsp;</td>
+                  <td style="padding:4px 0 4px 16px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:16px; line-height:1.7; color:#1e293b; white-space:pre-wrap;">{{message}}</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Reply button -->
+          <tr>
+            <td style="padding:28px 32px 8px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="border-radius:999px; background-color:#10b981; background-image:linear-gradient(120deg,#34d399,#22d3ee);">
+                    <a href="mailto:{{user_email}}?subject=Re:%20Your%20message%20on%20my%20portfolio" style="display:inline-block; padding:13px 26px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:15px; font-weight:700; color:#04130e; text-decoration:none; border-radius:999px;">
+                      Reply to {{user_name}} &rarr;
+                    </a>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:12px 0 0; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:13px; color:#64748b;">
+                Or just hit <strong style="color:#334155;">Reply</strong> - it goes straight to {{user_email}}.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Details -->
+          <tr>
+            <td style="padding:24px 32px 28px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #e2e8f0;">
+                <tr>
+                  <td style="padding-top:16px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:13px; line-height:1.8; color:#64748b;">
+                    <strong style="color:#334155;">Received:</strong> {{sent_at}}<br />
+                    <strong style="color:#334155;">Page:</strong> <a href="{{page_url}}" style="color:#0891b2; text-decoration:none;">{{page_url}}</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background-color:#0b0f14; padding:18px 32px; text-align:center; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:12px; line-height:1.6; color:#64748b;">
+              Made with <span style="color:#ef4444;">&#10084;</span> by Owais &middot; <a href="https://owii-codes.github.io" style="color:#34d399; text-decoration:none;">@owii_codes</a>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

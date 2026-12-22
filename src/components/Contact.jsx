@@ -1,10 +1,35 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
-import { FiMail, FiPhone, FiSend, FiCheckCircle, FiAlertCircle } from "react-icons/fi";
+import { FiMail, FiPhone, FiSend, FiCheckCircle, FiAlertCircle, FiX } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa6";
 import { profile } from "../data/profile.js";
 import SectionHeader from "./SectionHeader.jsx";
 import Socials from "./Socials.jsx";
+
+// Pop-up confirmation after sending; hides itself after a few seconds.
+function Toast({ status, onClose }) {
+  useEffect(() => {
+    if (status !== "sent" && status !== "error") return;
+    const t = setTimeout(onClose, status === "sent" ? 5000 : 8000);
+    return () => clearTimeout(t);
+  }, [status, onClose]);
+
+  if (status !== "sent" && status !== "error") return null;
+  const ok = status === "sent";
+  return (
+    <div className={`toast ${ok ? "toast--ok" : "toast--err"}`} role={ok ? "status" : "alert"}>
+      <span className="toast__icon">{ok ? <FiCheckCircle aria-hidden /> : <FiAlertCircle aria-hidden />}</span>
+      <div className="toast__body">
+        <strong>{ok ? "Message sent!" : "Message not sent"}</strong>
+        <span>
+          {ok ? "Thanks for reaching out - I'll get back to you soon." : <>Please try again, or email me at <a href={`mailto:${profile.email}`}>{profile.email}</a>.</>}
+        </span>
+      </div>
+      <button type="button" className="toast__close" aria-label="Dismiss" onClick={onClose}><FiX /></button>
+      <span className="toast__bar" aria-hidden />
+    </div>
+  );
+}
 
 export default function Contact() {
   const form = useRef(null);
@@ -13,6 +38,10 @@ export default function Contact() {
   const onSubmit = async (e) => {
     e.preventDefault();
     setStatus("sending");
+    // Extra details for the notification email (see email-template/).
+    const f = form.current;
+    f.sent_at.value = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" }) + " IST";
+    f.page_url.value = window.location.href;
     try {
       await emailjs.sendForm(profile.emailjs.serviceId, profile.emailjs.templateId, form.current, {
         publicKey: profile.emailjs.publicKey,
@@ -49,6 +78,8 @@ export default function Contact() {
           </div>
 
           <form ref={form} onSubmit={onSubmit} className="card contact__form reveal">
+            <input type="hidden" name="sent_at" />
+            <input type="hidden" name="page_url" />
             <div className="field">
               <label htmlFor="c-name">Name</label>
               <input id="c-name" name="user_name" autoComplete="name" required maxLength={80} />
@@ -65,19 +96,8 @@ export default function Contact() {
             <button type="submit" className="btn btn--primary" disabled={status === "sending"}>
               {status === "sending" ? "Sending…" : <>Send message <FiSend aria-hidden /></>}
             </button>
-
-            <p className="form-status" role="status" aria-live="polite">
-              {status === "sent" && (
-                <span className="form-status--ok"><FiCheckCircle aria-hidden /> Thanks! Your message is on its way - I'll reply soon.</span>
-              )}
-              {status === "error" && (
-                <span className="form-status--err">
-                  <FiAlertCircle aria-hidden /> Something went wrong. Please email me directly at{" "}
-                  <a href={`mailto:${profile.email}`}>{profile.email}</a>.
-                </span>
-              )}
-            </p>
           </form>
+          <Toast status={status} onClose={() => setStatus("idle")} />
         </div>
       </div>
     </section>
