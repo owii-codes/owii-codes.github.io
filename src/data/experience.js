@@ -5,7 +5,7 @@ export const experience = [
     type: "work",
     role: "Software Engineer",
     org: "Ampersand Group (Path Saathi)",
-    place: "Hyderabad · Hybrid",
+    place: "Hyderabad",
     period: "Aug 2026 — Present",
     current: true,
     link: "https://pathsaathi.com",

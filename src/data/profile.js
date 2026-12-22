@@ -28,7 +28,6 @@ export const profile = {
     companyFull: "Ampersand Group (Path Saathi)",
     url: "https://pathsaathi.com",
     since: "Aug 2026",
-    mode: "Hybrid",
   },
 
   email: "owais.athar.8092@gmail.com",
