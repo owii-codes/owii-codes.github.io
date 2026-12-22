@@ -613,17 +613,26 @@ a.reel__btn { position: relative; }
   opacity: 0; transform: translateY(-4px); transition: opacity 0.2s, transform 0.2s var(--ease);
 }
 .reel__btn:hover .reel__cta, .reel__btn:focus-visible .reel__cta { opacity: 1; transform: none; }
-@media (hover: none) { .reel__cta { opacity: 1; transform: none; } }
 
 @media (max-width: 900px) {
   .reel-grid {
     grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(200px, 46%);
     overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.5rem;
-    margin-inline: -1.25rem; padding-inline: 1.25rem; scrollbar-width: thin;
+    margin-inline: -1.25rem; padding-inline: 1.25rem; scroll-padding-inline: 1.25rem; scrollbar-width: none;
   }
+  .reel-grid::-webkit-scrollbar { display: none; }
   .reel { scroll-snap-align: start; }
 }
 @media (max-width: 480px) { .reel-grid { grid-auto-columns: 68%; } }
+
+.carousel__controls { display: none; align-items: center; justify-content: center; gap: 0.75rem; margin-top: 0.9rem; }
+.carousel__dots { display: flex; gap: 0.4rem; }
+.carousel__dot {
+  width: 8px; height: 8px; padding: 0; border: 0; border-radius: 999px; cursor: pointer;
+  background: var(--border-strong); transition: width 0.3s var(--ease), background-color 0.3s;
+}
+.carousel__dot.is-active { width: 22px; background: var(--gradient); }
+@media (max-width: 900px) { .carousel__controls { display: flex; } }
 
 .articles { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
 .article { display: flex; flex-direction: column; gap: 0.75rem; padding: 1.4rem; transition: transform 0.25s var(--ease), border-color 0.25s; }

@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from "react";
+import { Children, useCallback, useEffect, useRef, useState } from "react";
 import { FaYoutube, FaInstagram, FaPlay } from "react-icons/fa6";
-import { FiArrowUpRight, FiBookOpen } from "react-icons/fi";
+import { FiArrowUpRight, FiBookOpen, FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { articles, channels, reels, shorts } from "../data/content.js";
 import SectionHeader from "./SectionHeader.jsx";
 
@@ -17,6 +17,87 @@ function BlockHeader({ icon: Icon, iconClass, title, note, href, cta }) {
       <a href={href} target="_blank" rel="noreferrer" className="btn btn--ghost btn--sm">
         {cta} <FiArrowUpRight aria-hidden />
       </a>
+    </div>
+  );
+}
+
+// On phones and tablets (<= 900px) the row becomes a carousel: it advances on its
+// own every few seconds while on screen, pauses while the visitor touches it or a
+// Short is playing, and has previous/next buttons and dots. Desktop keeps the grid.
+const MOBILE = "(max-width: 900px)";
+const AUTO_MS = 3500;
+
+function Carousel({ label, children }) {
+  const track = useRef(null);
+  const holdUntil = useRef(0);
+  const [active, setActive] = useState(0);
+  const [mobile, setMobile] = useState(() => window.matchMedia(MOBILE).matches);
+  const count = Children.count(children);
+
+  useEffect(() => {
+    const mq = window.matchMedia(MOBILE);
+    const onChange = () => setMobile(mq.matches);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
+
+  const go = useCallback((i) => {
+    const el = track.current;
+    if (!el) return;
+    const n = (i + count) % count;
+    const items = el.children;
+    el.scrollTo({ left: items[n].offsetLeft - items[0].offsetLeft, behavior: "smooth" });
+  }, [count]);
+
+  // Work out which card is in front from the scroll position.
+  const onScroll = () => {
+    const el = track.current;
+    const items = el.children;
+    if (el.scrollLeft >= el.scrollWidth - el.clientWidth - 2) return setActive(count - 1);
+    const step = items.length > 1 ? items[1].offsetLeft - items[0].offsetLeft : 1;
+    setActive(Math.round(el.scrollLeft / step));
+  };
+
+  // A touch or button press holds autoplay back for a while.
+  const hold = () => { holdUntil.current = Date.now() + 8000; };
+
+  useEffect(() => {
+    if (!mobile || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const el = track.current;
+    let visible = false;
+    const io = new IntersectionObserver(([e]) => { visible = e.isIntersecting; }, { threshold: 0.6 });
+    io.observe(el);
+    const timer = setInterval(() => {
+      if (!visible || Date.now() < holdUntil.current || el.querySelector("iframe")) return;
+      go(active + 1);
+    }, AUTO_MS);
+    return () => { clearInterval(timer); io.disconnect(); };
+  }, [mobile, active, go]);
+
+  return (
+    <div className="carousel" role="region" aria-roledescription="carousel" aria-label={label}>
+      <div className="reel-grid" ref={track} onScroll={onScroll} onPointerDown={hold} onFocus={hold}>
+        {children}
+      </div>
+      <div className="carousel__controls">
+        <button type="button" className="icon-btn" aria-label="Previous" onClick={() => { hold(); go(active - 1); }}>
+          <FiChevronLeft />
+        </button>
+        <div className="carousel__dots">
+          {Children.map(children, (_, i) => (
+            <button
+              type="button"
+              className={`carousel__dot ${i === active ? "is-active" : ""}`}
+              aria-label={`Go to item ${i + 1}`}
+              aria-current={i === active}
+              onClick={() => { hold(); go(i); }}
+            />
+          ))}
+        </div>
+        <button type="button" className="icon-btn" aria-label="Next" onClick={() => { hold(); go(active + 1); }}>
+          <FiChevronRight />
+        </button>
+      </div>
     </div>
   );
 }
@@ -92,17 +173,17 @@ export default function Content() {
         </SectionHeader>
 
         <div className="content__block">
-          <BlockHeader icon={FaYoutube} iconClass="is-yt" title="YouTube Shorts" note="@owii_codes · tap to play here" href={channels.youtube} cta="More on YouTube" />
-          <div className="reel-grid">
+          <BlockHeader icon={FaYoutube} iconClass="is-yt" title="YouTube Shorts" note="@owii_codes" href={channels.youtube} cta="More on YouTube" />
+          <Carousel label="YouTube Shorts">
             {shorts.map((s) => <ShortCard key={s.id} short={s} />)}
-          </div>
+          </Carousel>
         </div>
 
         <div className="content__block">
-          <BlockHeader icon={FaInstagram} iconClass="is-ig" title="Instagram Reels" note="@owii_codes · tap to watch on Instagram" href={channels.instagram} cta="More on Instagram" />
-          <div className="reel-grid">
+          <BlockHeader icon={FaInstagram} iconClass="is-ig" title="Instagram Reels" note="@owii_codes" href={channels.instagram} cta="More on Instagram" />
+          <Carousel label="Instagram Reels">
             {reels.map((r) => <ReelCard key={r.slug} reel={r} />)}
-          </div>
+          </Carousel>
         </div>
 
         <div className="content__block">
