@@ -12,6 +12,8 @@ const VERSIONS = {
   ats: ["resume-ats.html", "Md-Owais-Athar-Resume-ATS.pdf"], // plain single column for job portals
   v3: ["resume-v3.html", "Md-Owais-Athar-Resume-v3.pdf"], // v2 design, wording rewritten around results
   "ats-v3": ["resume-ats-v3.html", "Md-Owais-Athar-Resume-ATS-v3.pdf"], // ATS layout with the v3 wording
+  v4: ["resume-v4.html", "Md-Owais-Athar-Resume-v4.pdf"], // four best projects, ERP modules, no semicolons
+  "ats-v4": ["resume-ats-v4.html", "Md-Owais-Athar-Resume-ATS-v4.pdf"], // ATS layout with the v4 wording
 };
 
 const puppeteer = (await import(process.env.PUPPETEER_PATH || "puppeteer-core")).default;
