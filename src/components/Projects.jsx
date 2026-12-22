@@ -56,10 +56,20 @@ function ProjectCard({ project }) {
         {project.subtitle && <p className="project__subtitle">{project.subtitle}</p>}
         <p className="project__desc">{project.description}</p>
 
-        {project.highlights && (
-          <ul className="project__highlights">
-            {project.highlights.map((h) => <li key={h}>{h}</li>)}
-          </ul>
+        {project.metrics && (
+          <div className="metrics">
+            <dl className={`metrics__grid metrics__grid--${project.metrics.length}`}>
+              {project.metrics.map(([value, label]) => (
+                <div key={label} className="metrics__item">
+                  <dt>{label}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ))}
+            </dl>
+            {project.metricsNote && (
+              <p className="metrics__note"><span className="status__dot" aria-hidden /> {project.metricsNote}</p>
+            )}
+          </div>
         )}
 
         <ul className="tags">
