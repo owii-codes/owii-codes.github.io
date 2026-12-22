@@ -14,6 +14,8 @@ const VERSIONS = {
   "ats-v3": ["resume-ats-v3.html", "Md-Owais-Athar-Resume-ATS-v3.pdf"], // ATS layout with the v3 wording
   v4: ["resume-v4.html", "Md-Owais-Athar-Resume-v4.pdf"], // four best projects, ERP modules, no semicolons
   "ats-v4": ["resume-ats-v4.html", "Md-Owais-Athar-Resume-ATS-v4.pdf"], // ATS layout with the v4 wording
+  v5: ["resume-v5.html", "Md-Owais-Athar-Resume-v5.pdf"], // new summary, Job Drive, certificate links, new-tab links
+  "ats-v5": ["resume-ats-v5.html", "Md-Owais-Athar-Resume-ATS-v5.pdf"], // ATS layout with the v5 wording
 };
 
 const puppeteer = (await import(process.env.PUPPETEER_PATH || "puppeteer-core")).default;
