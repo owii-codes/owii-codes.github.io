@@ -40,11 +40,10 @@
     />
 
     <script>
-      // Apply the saved (or system) theme before first paint to avoid a flash.
+      // Apply the saved theme (dark by default) before first paint to avoid a flash.
       (function () {
         try {
-          var t = localStorage.getItem("theme");
-          if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+          var t = localStorage.getItem("theme") || "dark";
           document.documentElement.dataset.theme = t;
         } catch (e) {
           document.documentElement.dataset.theme = "dark";

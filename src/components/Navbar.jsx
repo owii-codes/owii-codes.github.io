@@ -9,7 +9,7 @@ const LINKS = [
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
   { id: "stack", label: "Stack" },
-  { id: "content", label: "Content" },
+  { id: "content", label: "Creator" },
   { id: "contact", label: "Contact" },
 ];
 const IDS = ["home", ...LINKS.map((l) => l.id)];

@@ -1,5 +1,5 @@
 import { FiArrowDown, FiAward, FiBriefcase, FiExternalLink, FiMapPin, FiZap } from "react-icons/fi";
-import { FaYoutube, FaInstagram } from "react-icons/fa6";
+import { FaYoutube, FaInstagram, FaFacebook } from "react-icons/fa6";
 import creator from "../assets/creator.webp";
 import { about, certifications, profile } from "../data/profile.js";
 import SectionHeader from "./SectionHeader.jsx";
@@ -30,6 +30,7 @@ export default function About() {
                 <div className="creator__links">
                   <a href={profile.socials.youtube} target="_blank" rel="noreferrer" className="icon-btn" aria-label="YouTube"><FaYoutube /></a>
                   <a href={profile.socials.instagram} target="_blank" rel="noreferrer" className="icon-btn" aria-label="Instagram"><FaInstagram /></a>
+                  <a href={profile.socials.facebook} target="_blank" rel="noreferrer" className="icon-btn" aria-label="Facebook"><FaFacebook /></a>
                   <a href="#content" className="btn btn--ghost btn--sm">See my content <FiArrowDown aria-hidden /></a>
                 </div>
               </div>
