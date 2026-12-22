@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { FiMoon, FiSun, FiMenu, FiX, FiDownload } from "react-icons/fi";
 import { profile } from "../data/profile.js";
 import { useActiveSection } from "../hooks/useActiveSection.js";
-import avatar from "../assets/profile.webp";
+import avatar from "../assets/creator-face.webp";
 
 const LINKS = [
   { id: "about", label: "About" },
