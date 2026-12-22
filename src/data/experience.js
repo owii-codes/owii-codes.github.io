@@ -13,7 +13,7 @@ export const experience = [
     current: true,
     link: "https://pathsaathi.com",
     points: [
-      "Build government-backed platforms with a focus on scalable, reliable solutions - the Path Saathi platform, an ERP for MSSDS (MIDC & MSBTE), JobPortal and Job Drive.",
+      "Build government-backed platforms with a focus on scalable, reliable solutions - the Path Saathi platform, an ERP for MSSDS (MIDC & MSBTE), the Learning Management System, AI Skill Passport interviews, Job Drive and JobPortal.",
       "Develop full stack and cross-platform applications, designing both frontend and backend services.",
       "Work across LMS, ERP and job portal products, and integrate AI/LLM capabilities into them.",
     ],
