@@ -21,7 +21,7 @@ export default function GitHubActivity({ theme }) {
   return (
     <section id="activity" className="section">
       <div className="container">
-        <SectionHeader eyebrow="Consistency" title="Days I code">
+        <SectionHeader title="Days I code">
           Contributions over the last year across my work and personal GitHub accounts.
         </SectionHeader>
 

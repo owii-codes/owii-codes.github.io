@@ -87,7 +87,7 @@ export default function Content() {
   return (
     <section id="content" className="section">
       <div className="container">
-        <SectionHeader eyebrow="Creator" title="Tech content">
+        <SectionHeader title="Tech content">
           I break down developer concepts in short videos and write about careers and engineering on Naukri Creator Hub.
         </SectionHeader>
 

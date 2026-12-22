@@ -27,7 +27,7 @@ export default function Contact() {
   return (
     <section id="contact" className="section">
       <div className="container">
-        <SectionHeader eyebrow="Contact" title="Let's build something.">
+        <SectionHeader title="Let's build something.">
           Opportunities, collaborations, or just a hello - I usually reply within a day.
         </SectionHeader>
 

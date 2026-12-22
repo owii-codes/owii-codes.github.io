@@ -8,7 +8,7 @@ export default function About() {
   return (
     <section id="about" className="section">
       <div className="container">
-        <SectionHeader eyebrow="About" title="Engineer, builder, creator." />
+        <SectionHeader title="Engineer, builder, creator." />
 
         <div className="about__grid">
           <div className="about__main">
@@ -21,7 +21,6 @@ export default function About() {
             <div className="card creator reveal">
               <img src={creator} alt={`${profile.name} as @${profile.handle}, tech creator`} width="200" height="200" loading="lazy" />
               <div className="creator__body">
-                <p className="eyebrow">Creator</p>
                 <h3>@{profile.handle}</h3>
                 <p className="muted">
                   Short tech videos on YouTube & Instagram, and career articles on Naukri Creator Hub -

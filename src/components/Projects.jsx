@@ -136,7 +136,7 @@ export default function Projects() {
   return (
     <section id="projects" className="section">
       <div className="container">
-        <SectionHeader eyebrow="Selected work" title="Projects">
+        <SectionHeader title="Projects">
           Production platforms for companies and clients, plus products I build on my own.
         </SectionHeader>
 

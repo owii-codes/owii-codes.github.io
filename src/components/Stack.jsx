@@ -5,7 +5,7 @@ export default function Stack() {
   return (
     <section id="stack" className="section">
       <div className="container">
-        <SectionHeader eyebrow="Toolbox" title="Tech stack">
+        <SectionHeader title="Tech stack">
           The tools I reach for to take a product from idea to production.
         </SectionHeader>
 
