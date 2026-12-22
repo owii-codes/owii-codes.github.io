@@ -37,10 +37,12 @@ export const experience = [
     place: "Hyderabad",
     period: "May 2023 — May 2025",
     points: [
-      "Delivered 5 web projects, 5 Android and 5 iOS applications across the full SDLC.",
-      "Built REST APIs, authentication and third-party integrations with React, React Native, Node.js and Laravel.",
+      "Shipped 15 products end to end: 5 web platforms, 5 Android apps and 5 iOS apps, owning the full SDLC from requirements and design to testing, release and deployment.",
+      "Built cross-platform mobile apps in React Native, with one codebase serving both Android and iOS, released through Android Studio and Xcode.",
+      "Designed REST APIs, authentication and database layers in Node.js/Express and PHP/Laravel, and integrated third-party services to extend each product.",
+      "Improved performance and responsiveness through profiling and refactoring, and kept apps stable with debugging, bug fixing and code reviews.",
     ],
-    tags: ["React Native", "React", "Node.js", "PHP", "Laravel"],
+    tags: ["React Native", "React", "JavaScript", "Node.js", "Express", "PHP", "Laravel", "MySQL", "REST APIs", "Android Studio", "Xcode"],
   },
   {
     type: "education",

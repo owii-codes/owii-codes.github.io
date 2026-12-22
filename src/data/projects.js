@@ -36,7 +36,7 @@ const allProjects = [
     title: "MIDC & MSBTE ERP",
     subtitle: "Government ERP",
     description:
-      "ERP for the Maharashtra State Skill Development Society (MSSDS), serving MIDC and MSBTE. Tracks enrolments, attendance, admissions funnels and enquiries across centres, with live dashboards and leaderboards per centre.",
+      "ERP for the Maharashtra State Skill Development Society (MSSDS), serving MIDC and MSBTE. Tracks enrolments, attendance and admissions, with live dashboards and leaderboards per centre.",
     metrics: [["5", "skill centres"], ["10+", "ERP modules"], ["3", "live dashboards"]],
     stack: ["Next.js 15", "React 19", "TanStack Query", "Zustand", "FastAPI", "PostgreSQL", "AWS EKS"],
     image: "/projects/midc-erp.webp", // user name and figures are masked
@@ -49,7 +49,7 @@ const allProjects = [
     title: "Job Drive",
     subtitle: "Hiring drive management",
     description:
-      "Free job search and walk-in hiring drives across Maharashtra, with verified candidates and employers. Each candidate's training record travels with every application.",
+      "Free job search and walk-in hiring drives across Maharashtra, with verified candidates and employers. Search by role, employer or city, and each candidate's training record travels with every application.",
     metrics: [["336", "companies hiring"], ["5", "upcoming drives"], ["100%", "employers verified"]],
     metricsNote: "Live on jobs.pathsaathi.com · Dec 2026",
     stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
@@ -60,15 +60,26 @@ const allProjects = [
   },
   {
     category: "work",
-    hidden: true, // not launched yet — remove this line to show it again
     title: "JobPortal",
     subtitle: "Recruitment platform",
     description:
-      "Job portal within the Path Saathi ecosystem, with candidate and recruiter workflows.",
+      "Job portal in the Path Saathi ecosystem, with separate candidate and recruiter workflows — profiles, job postings and applications — built on the same Next.js and FastAPI stack as the main platform.",
     metrics: [["2", "user roles"]],
     stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
     image: "/projects/pathsaathi-jobs.webp",
     status: "soon",
+    org: PS,
+  },
+  {
+    category: "work",
+    title: "AI Skill Passport",
+    subtitle: "AI voice interview platform",
+    description:
+      "AI voice interviewer for Path Saathi's Skill Passport. An AI host asks each question aloud, candidates answer on camera against a timer, and speech is transcribed live, with OpenAI powering the interviewer.",
+    metrics: [["Voice", "AI interviewer"], ["Live", "speech-to-text"], ["Timed", "answers on camera"]],
+    stack: ["Next.js", "TypeScript", "Tailwind", "Drizzle", "PostgreSQL", "OpenAI", "AWS S3"],
+    image: "/projects/ai-skill-passport.webp", // webcam tile cropped out
+    status: "private",
     org: PS,
   },
 
@@ -167,6 +178,18 @@ const allProjects = [
   },
   {
     category: "personal",
+    title: "Multi URL Request Tester",
+    subtitle: "Endpoint monitoring & response testing",
+    description:
+      "Monitoring suite that fires repeated requests at many URLs on per-target intervals, routed through a server proxy to get past CORS. Live KPIs, a filterable request console and CSV/JSON log export.",
+    metrics: [["6", "live KPIs"], ["5", "target filters"], ["CSV/JSON", "log export"]],
+    stack: ["React", "TypeScript", "Tailwind", "Node.js", "REST", "Google AI Studio"],
+    image: "/projects/multi-url-tester.webp",
+    live: "https://multi-url-request-tester.ai.studio",
+    status: "live",
+  },
+  {
+    category: "personal",
     title: "Offline Billing Pro",
     subtitle: "Offline-first desktop billing",
     description:
@@ -181,7 +204,7 @@ const allProjects = [
     title: "Masterpiece Catering",
     subtitle: "Business website · Giridih",
     description:
-      "Premium site for a wedding and event caterer — services, gallery, testimonials and one-tap booking via call or WhatsApp.",
+      "Premium site for a wedding and event caterer in Giridih — services for six event types, a gallery, testimonials and a six-step booking journey ending in a one-tap call or WhatsApp. SEO-ready.",
     metrics: [["6", "event types"], ["6-step", "booking journey"], ["1-tap", "call & WhatsApp"]],
     stack: ["React", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "Responsive", "SEO"],
     image: "/projects/masterpiece-catering.webp",
@@ -193,7 +216,7 @@ const allProjects = [
     title: "Beauty Telecom",
     subtitle: "Business website · Madhupur",
     description:
-      "Site for a mobile shop and authorised Vivo dealer — brands, repairs, accessories, EMI offers and click-to-call.",
+      "Site for a mobile shop and authorised Vivo dealer in Madhupur — brands, repairs, accessories and EMI offers from four finance partners, with one-tap call and WhatsApp. SEO-ready and fully responsive.",
     metrics: [["4", "EMI partners"], ["1-tap", "call & WhatsApp"]],
     stack: ["React", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "Responsive", "SEO"],
     image: "/projects/beauty-telecom.webp",

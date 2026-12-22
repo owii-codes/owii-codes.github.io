@@ -7,13 +7,14 @@ import {
   SiStripe, SiShopify, SiFigma, SiPostman, SiGit, SiVite,
   SiSqlalchemy, SiJsonwebtokens, SiSocketdotio, SiGraphql,
   SiPydantic, SiWhatsapp, SiHtml5, SiBootstrap, SiAndroid, SiApple,
+  SiGoogle, SiGooglegemini, SiSwagger,
 } from "react-icons/si";
 import { FaAws, FaRobot } from "react-icons/fa6";
 import { RiBearSmileLine } from "react-icons/ri";
 import { VscAzureDevops } from "react-icons/vsc";
 import {
   TbApi, TbBrandReactNative, TbPrompt, TbBrandOpenai, TbBrandTwilio,
-  TbUserShield, TbKey, TbWebhook, TbMessageChatbot, TbTruckDelivery,
+  TbUserShield, TbKey, TbWebhook, TbMessageChatbot, TbTruckDelivery, TbMail,
 } from "react-icons/tb";
 
 // Order matters: the first three (largest) groups share the top row.
@@ -35,6 +36,7 @@ export const stack = [
       { name: "Vite", icon: SiVite },
       { name: "HTML5 & CSS3", icon: SiHtml5 },
       { name: "Bootstrap", icon: SiBootstrap },
+      { name: "Figma", icon: SiFigma },
     ],
   },
   {
@@ -55,6 +57,8 @@ export const stack = [
       { name: "RBAC", icon: TbUserShield },
       { name: "OAuth 2.0", icon: TbKey },
       { name: "Webhooks", icon: TbWebhook },
+      { name: "Swagger", icon: SiSwagger },
+      { name: "Postman", icon: SiPostman },
     ],
   },
   {
@@ -62,6 +66,8 @@ export const stack = [
     items: [
       { name: "OpenAI", icon: TbBrandOpenai },
       { name: "Claude", icon: SiClaude },
+      { name: "Google AI Studio", icon: SiGooglegemini },
+      { name: "Google Flow", icon: SiGoogle },
       { name: "LLM Integrations", icon: FaRobot },
       { name: "Prompt Engineering", icon: TbPrompt },
       { name: "AI Chatbots", icon: TbMessageChatbot },
@@ -70,9 +76,8 @@ export const stack = [
       { name: "Shiprocket", icon: TbTruckDelivery },
       { name: "Twilio", icon: TbBrandTwilio },
       { name: "WhatsApp API", icon: SiWhatsapp },
+      { name: "SendGrid", icon: TbMail },
       { name: "Shopify API", icon: SiShopify },
-      { name: "Figma", icon: SiFigma },
-      { name: "Postman", icon: SiPostman },
     ],
   },
   {
