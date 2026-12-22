@@ -554,7 +554,7 @@ p { margin: 0; }
 
 
 /* ==========================================================================
-   About — creator card
+   About - creator card
    ========================================================================== */
 .about__main { display: grid; gap: 1.75rem; }
 .creator { display: flex; gap: 1.5rem; align-items: center; padding: 1.25rem; }

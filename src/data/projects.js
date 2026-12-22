@@ -6,7 +6,7 @@
 //
 // status:   "live" | "private" | "soon"
 // hidden:   true keeps a project in this file but off the site
-// metrics:  [value, label] pairs shown as tiles — use real, verifiable numbers.
+// metrics:  [value, label] pairs shown as tiles - use real, verifiable numbers.
 //           metricsNote says where live figures came from.
 // image:    screenshot path (put files in public/projects/) or URL.
 //           Leave it out to show a styled placeholder with `initials`.
@@ -16,7 +16,7 @@ const PS = "Path Saathi";
 
 const allProjects = [
   // ─── Professional work ───────────────────────────────────────────────────
-  // Path Saathi (Ampersand Group) — current role, Aug 2026 onwards
+  // Path Saathi (Ampersand Group) - current role, Aug 2026 onwards
   {
     category: "work",
     title: "PathSaathi",
@@ -63,7 +63,7 @@ const allProjects = [
     title: "JobPortal",
     subtitle: "Recruitment platform",
     description:
-      "Job portal in the Path Saathi ecosystem, with separate candidate and recruiter workflows — profiles, job postings and applications — built on the same Next.js and FastAPI stack as the main platform.",
+      "Job portal in the Path Saathi ecosystem, with separate candidate and recruiter workflows - profiles, job postings and applications - built on the same Next.js and FastAPI stack as the main platform.",
     metrics: [["2", "user roles"], ["3", "workflows"], ["1", "shared stack"]],
     stack: ["Next.js", "TypeScript", "Tailwind", "FastAPI", "PostgreSQL", "Docker"],
     image: "/projects/pathsaathi-jobs.webp",
@@ -97,7 +97,7 @@ const allProjects = [
     org: PS,
   },
 
-  // Technocrats Horizons — Jun 2025 to Jul 2026
+  // Technocrats Horizons - Jun 2025 to Jul 2026
   {
     category: "work",
     title: "ThreeView AI",
@@ -116,7 +116,7 @@ const allProjects = [
     title: "Team Hub",
     subtitle: "AI-powered learning management system",
     description:
-      "LMS with course management, assessments, certification and progress tracking — plus LLM-driven recommendations, chatbot assistance and content automation.",
+      "LMS with course management, assessments, certification and progress tracking - plus LLM-driven recommendations, chatbot assistance and content automation.",
     metrics: [["50%", "less manual"], ["40%", "faster APIs"], ["35%", "more engagement"]],
     stack: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "AWS", "LLMs"],
     // Live URL is showing a maintenance page (Dec 2026). When it is back, restore:
@@ -144,7 +144,7 @@ const allProjects = [
     title: "Infographic AI Studio",
     subtitle: "AI infographic generator",
     description:
-      "Upload references, describe what you need and generate premium, downloadable infographics with AI — bring your own OpenAI, Gemini or Claude key.",
+      "Upload references, describe what you need and generate premium, downloadable infographics with AI - bring your own OpenAI, Gemini or Claude key.",
     metrics: [["3", "AI providers"], ["BYOK", "own API key"], ["3-step", "workflow"]],
     stack: ["React", "TypeScript", "Tailwind", "OpenAI", "Gemini", "Claude"],
     image: "/projects/infographic-studio.webp",
@@ -218,7 +218,7 @@ const allProjects = [
     title: "Masterpiece Catering",
     subtitle: "Business website · Giridih",
     description:
-      "Premium site for a wedding and event caterer in Giridih — services for six event types, a gallery, testimonials and a six-step booking journey ending in a one-tap call or WhatsApp. SEO-ready.",
+      "Premium site for a wedding and event caterer in Giridih - services for six event types, a gallery, testimonials and a six-step booking journey ending in a one-tap call or WhatsApp. SEO-ready.",
     metrics: [["6", "event types"], ["6-step", "booking"], ["1-tap", "call & WhatsApp"]],
     stack: ["React", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "Responsive", "SEO"],
     image: "/projects/masterpiece-catering.webp",
@@ -230,7 +230,7 @@ const allProjects = [
     title: "Beauty Telecom",
     subtitle: "Business website · Madhupur",
     description:
-      "Site for a mobile shop and authorised Vivo dealer in Madhupur — brands, repairs, accessories and EMI offers from four finance partners, with one-tap call and WhatsApp. SEO-ready and fully responsive.",
+      "Site for a mobile shop and authorised Vivo dealer in Madhupur - brands, repairs, accessories and EMI offers from four finance partners, with one-tap call and WhatsApp. SEO-ready and fully responsive.",
     metrics: [["4", "EMI partners"], ["1-tap", "call & WhatsApp"], ["Vivo", "authorised dealer"]],
     stack: ["React", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "Responsive", "SEO"],
     image: "/projects/beauty-telecom.webp",

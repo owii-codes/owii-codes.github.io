@@ -1,6 +1,6 @@
 # owii-codes.github.io
 
-Personal portfolio of **Md Owais Athar** — live at https://owii-codes.github.io
+Personal portfolio of **Md Owais Athar** - live at https://owii-codes.github.io
 
 Built with React 19 + Vite. No UI framework; one stylesheet with light/dark themes.
 

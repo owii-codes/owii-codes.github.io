@@ -167,7 +167,7 @@ export default function Projects() {
           <summary>
             <span>
               <strong>Masai School bootcamp</strong>
-              <span className="muted"> — {earlier.length} full stack builds · 2022</span>
+              <span className="muted"> - {earlier.length} full stack builds · 2022</span>
             </span>
             <FiChevronDown className="earlier__chevron" aria-hidden />
           </summary>

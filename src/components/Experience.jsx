@@ -7,7 +7,7 @@ export default function Experience() {
     <section id="experience" className="section">
       <div className="container">
         <SectionHeader eyebrow="Journey" title="Experience & education">
-          From mechanical engineering to shipping production software — the path so far.
+          From mechanical engineering to shipping production software - the path so far.
         </SectionHeader>
 
         <ol className="timeline">

@@ -17,10 +17,13 @@ export const profile = {
     "Next.js & FastAPI Engineer",
     "AI / LLM Integrations",
     "React Native Developer",
+    "MERN Developer",
+    "Mobile Developer",
+    "Tech Content Creator",
   ],
 
   tagline:
-    "I build scalable web, mobile and AI-powered products end to end — from database schema to pixel-perfect UI.",
+    "I build scalable web, mobile and AI-powered products end to end - from database schema to pixel-perfect UI.",
 
   currentRole: {
     title: "Software Engineer",
@@ -69,14 +72,14 @@ export const stats = [
 ];
 
 export const about = [
-  `I'm ${profile.name}, a full stack developer from ${profile.hometown}, now based in ${profile.location}. I design and ship end-to-end products — backend architecture, REST APIs, databases, polished frontends and cross-platform mobile apps.`,
+  `I'm ${profile.name}, a full stack developer from ${profile.hometown}, now based in ${profile.location}. I design and ship end-to-end products - backend architecture, REST APIs, databases, polished frontends and cross-platform mobile apps.`,
   "Lately my work centres on AI-powered products: LLM integrations, prompt engineering, chat assistants and automation workflows that remove manual effort for real businesses. I care about performance, security and code that the next developer can actually maintain.",
-  `Beyond engineering, I create tech content on YouTube and Naukri Creator Hub, and share the story of switching from mechanical engineering to software — building in public for a ${profile.linkedinCommunity} LinkedIn community.`,
+  `Beyond engineering, I create tech content on YouTube and Naukri Creator Hub, and share the story of switching from mechanical engineering to software - building in public for a ${profile.linkedinCommunity} LinkedIn community.`,
 ];
 
 export const certifications = [
   { name: "AI For Business Leaders", issuer: "Outskill" },
-  { name: "Google Cloud – AI Edition", issuer: "Google Cloud Technical Series" },
+  { name: "Google Cloud - AI Edition", issuer: "Google Cloud Technical Series" },
   { name: "Introduction to Artificial Intelligence", issuer: "SkillUp / Simplilearn" },
   { name: "Concept Explainer Marathon", issuer: "Masai School" },
   { name: "Node Package Manager", issuer: "Masai School" },

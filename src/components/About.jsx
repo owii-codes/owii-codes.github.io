@@ -24,7 +24,7 @@ export default function About() {
                 <p className="eyebrow">Creator</p>
                 <h3>@{profile.handle}</h3>
                 <p className="muted">
-                  Short tech videos on YouTube & Instagram, and career articles on Naukri Creator Hub —
+                  Short tech videos on YouTube & Instagram, and career articles on Naukri Creator Hub -
                   for a {profile.linkedinCommunity} LinkedIn community.
                 </p>
                 <div className="creator__links">

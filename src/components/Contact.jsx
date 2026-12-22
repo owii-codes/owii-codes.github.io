@@ -28,7 +28,7 @@ export default function Contact() {
     <section id="contact" className="section">
       <div className="container">
         <SectionHeader eyebrow="Contact" title="Let's build something.">
-          Opportunities, collaborations, or just a hello — I usually reply within a day.
+          Opportunities, collaborations, or just a hello - I usually reply within a day.
         </SectionHeader>
 
         <div className="contact__grid">
@@ -68,7 +68,7 @@ export default function Contact() {
 
             <p className="form-status" role="status" aria-live="polite">
               {status === "sent" && (
-                <span className="form-status--ok"><FiCheckCircle aria-hidden /> Thanks! Your message is on its way — I'll reply soon.</span>
+                <span className="form-status--ok"><FiCheckCircle aria-hidden /> Thanks! Your message is on its way - I'll reply soon.</span>
               )}
               {status === "error" && (
                 <span className="form-status--err">
