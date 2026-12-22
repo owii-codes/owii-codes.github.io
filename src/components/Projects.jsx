@@ -92,8 +92,8 @@ function ProjectCard({ project }) {
           </a>
         )}
         {!hasLinks && (
-          <span className="project__nolink">
-            {project.status === "soon" ? <><FiClock aria-hidden /> Launching soon</> : <><FiLock aria-hidden /> Private / internal system</>}
+          <span className="btn btn--ghost btn--sm project__nolink" aria-disabled="true">
+            {project.status === "soon" ? <><FiClock aria-hidden /> Coming soon</> : <><FiLock aria-hidden /> Private</>}
           </span>
         )}
       </div>

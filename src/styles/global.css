@@ -421,7 +421,8 @@ p { margin: 0; }
 .metrics__note .status__dot { color: var(--accent-1); box-shadow: 0 0 0 0 var(--accent-1); animation: pulse 2s infinite; }
 .project__tags { padding-top: 1rem; align-content: start; }
 .project__links { display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: center; padding-top: 1.25rem; padding-bottom: 1.4rem; align-self: start; }
-.project__nolink { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.15rem; font-size: 0.85rem; font-weight: 500; color: var(--text-faint); }
+.project__nolink { color: var(--text-muted); cursor: default; }
+.project__nolink:hover { transform: none; border-color: var(--border-strong); color: var(--text-muted); }
 
 .earlier { margin-top: 2.5rem; border: 1px dashed var(--border-strong); border-radius: var(--radius-lg); }
 .earlier summary {
