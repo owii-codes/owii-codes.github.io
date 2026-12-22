@@ -38,7 +38,7 @@ export default function Contact() {
   const onSubmit = async (e) => {
     e.preventDefault();
     setStatus("sending");
-    // Extra details for the notification email (see email-template/).
+    // Extra details shown in the EmailJS notification template.
     const f = form.current;
     f.sent_at.value = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" }) + " IST";
     f.page_url.value = window.location.href;
