@@ -101,6 +101,9 @@ function ProjectCard({ project }) {
   );
 }
 
+// Masai School bootcamp builds (2022) are hidden; set to true to show them again.
+const SHOW_BOOTCAMP = false;
+
 function EarlierCard({ project }) {
   return (
     <article className="earlier__item">
@@ -159,6 +162,7 @@ export default function Projects() {
           {shown.map((p) => <ProjectCard key={p.title} project={p} />)}
         </div>
 
+        {SHOW_BOOTCAMP && (
         <details className="earlier reveal">
           <summary>
             <span>
@@ -171,6 +175,7 @@ export default function Projects() {
             {earlier.map((p) => <EarlierCard key={p.title} project={p} />)}
           </div>
         </details>
+        )}
       </div>
     </section>
   );
