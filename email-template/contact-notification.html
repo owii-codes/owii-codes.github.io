@@ -1,22 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="light only" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="x-apple-disable-message-reformatting" />
+  <meta name="color-scheme" content="light" />
+  <meta name="supported-color-schemes" content="light" />
   <title>New portfolio message</title>
+  <style>
+    /* Base */
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: collapse; }
+    img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+    a { color: #0891b2; }
+    .wrap-anywhere { word-break: break-word; overflow-wrap: anywhere; }
+
+    /* Phones */
+    @media only screen and (max-width: 620px) {
+      .outer-pad { padding: 12px 8px !important; }
+      .card { width: 100% !important; border-radius: 12px !important; }
+      .pad { padding-left: 20px !important; padding-right: 20px !important; }
+      .head-pad { padding: 22px 20px !important; }
+      .stack { display: block !important; width: 100% !important; text-align: left !important; }
+      .stack-gap { padding-top: 10px !important; }
+      .title { font-size: 21px !important; line-height: 1.3 !important; }
+      .name { font-size: 17px !important; }
+      .msg { font-size: 15px !important; }
+      .btn-cell, .btn-table { width: 100% !important; }
+      .btn { display: block !important; width: auto !important; text-align: center !important; }
+    }
+  </style>
 </head>
-<body style="margin:0; padding:0; background-color:#eef2f5;">
+<body style="margin:0; padding:0; width:100%; background-color:#eef2f5;">
   <!-- Inbox preview line -->
-  <div style="display:none; max-height:0; overflow:hidden; opacity:0;">
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0; mso-hide:all;">
     {{user_name}} sent you a message from owii-codes.github.io
   </div>
 
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#eef2f5;">
     <tr>
-      <td align="center" style="padding:32px 12px;">
+      <td align="center" class="outer-pad" style="padding:32px 12px;">
 
-        <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%; max-width:600px; background-color:#ffffff; border-radius:16px; overflow:hidden; box-shadow:0 8px 30px rgba(15,23,42,0.08);">
+        <!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+        <table role="presentation" class="card" cellpadding="0" cellspacing="0" border="0" style="width:100%; max-width:600px; background-color:#ffffff; border-radius:16px; overflow:hidden;">
 
           <!-- Gradient strip -->
           <tr>
@@ -25,18 +52,18 @@
 
           <!-- Header -->
           <tr>
-            <td style="background-color:#0b0f14; padding:28px 32px;">
+            <td class="head-pad" style="background-color:#0b0f14; padding:28px 32px;">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
-                  <td style="font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:20px; font-weight:700; color:#e6edf3; letter-spacing:-0.2px;">
+                  <td class="stack" valign="middle" style="font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:20px; font-weight:700; color:#e6edf3;">
                     owii<span style="color:#34d399;">_codes</span>
                   </td>
-                  <td align="right" style="font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
-                    <span style="display:inline-block; padding:6px 12px; border-radius:999px; background-color:#11281f; color:#34d399; font-size:12px; font-weight:600;">&#9679;&nbsp; New message</span>
+                  <td class="stack stack-gap" valign="middle" align="right" style="font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; text-align:right;">
+                    <span style="display:inline-block; padding:6px 12px; border-radius:999px; background-color:#11281f; color:#34d399; font-size:12px; font-weight:600; white-space:nowrap;">&#9679;&nbsp; New message</span>
                   </td>
                 </tr>
               </table>
-              <h1 style="margin:22px 0 6px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:26px; line-height:1.25; font-weight:700; color:#ffffff;">
+              <h1 class="title" style="margin:20px 0 6px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:26px; line-height:1.25; font-weight:700; color:#ffffff;">
                 Someone reached out from your portfolio
               </h1>
               <p style="margin:0; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:14px; line-height:1.6; color:#94a3b8;">
@@ -47,13 +74,13 @@
 
           <!-- Sender -->
           <tr>
-            <td style="padding:28px 32px 8px;">
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f7f9fb; border:1px solid #e2e8f0; border-radius:12px;">
+            <td class="pad" style="padding:28px 32px 8px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f7f9fb; border:1px solid #e2e8f0; border-radius:12px; border-collapse:separate;">
                 <tr>
-                  <td style="padding:18px 20px;">
+                  <td style="padding:16px 18px;">
                     <p style="margin:0 0 4px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:11px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:#64748b;">From</p>
-                    <p style="margin:0 0 2px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:18px; font-weight:700; color:#0f172a;">{{user_name}}</p>
-                    <a href="mailto:{{user_email}}" style="font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:15px; color:#0891b2; text-decoration:none;">{{user_email}}</a>
+                    <p class="name wrap-anywhere" style="margin:0 0 2px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:18px; font-weight:700; color:#0f172a; word-break:break-word;">{{user_name}}</p>
+                    <a class="wrap-anywhere" href="mailto:{{user_email}}" style="font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:15px; color:#0891b2; text-decoration:none; word-break:break-all;">{{user_email}}</a>
                   </td>
                 </tr>
               </table>
@@ -62,12 +89,12 @@
 
           <!-- Message -->
           <tr>
-            <td style="padding:20px 32px 8px;">
+            <td class="pad" style="padding:20px 32px 8px;">
               <p style="margin:0 0 10px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:11px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:#64748b;">Message</p>
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;">
                 <tr>
-                  <td width="4" style="width:4px; background-color:#10b981; background-image:linear-gradient(180deg,#34d399,#22d3ee); border-radius:4px;">&nbsp;</td>
-                  <td style="padding:4px 0 4px 16px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:16px; line-height:1.7; color:#1e293b; white-space:pre-wrap;">{{message}}</td>
+                  <td width="4" style="width:4px; font-size:0; line-height:0; background-color:#10b981; background-image:linear-gradient(180deg,#34d399,#22d3ee); border-radius:4px;">&nbsp;</td>
+                  <td class="msg wrap-anywhere" style="padding:2px 0 2px 14px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:16px; line-height:1.7; color:#1e293b; white-space:pre-wrap; word-break:break-word;">{{message}}</td>
                 </tr>
               </table>
             </td>
@@ -75,30 +102,30 @@
 
           <!-- Reply button -->
           <tr>
-            <td style="padding:28px 32px 8px;">
-              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <td class="pad" style="padding:26px 32px 8px;">
+              <table role="presentation" class="btn-table" cellpadding="0" cellspacing="0" border="0">
                 <tr>
-                  <td style="border-radius:999px; background-color:#10b981; background-image:linear-gradient(120deg,#34d399,#22d3ee);">
-                    <a href="mailto:{{user_email}}?subject=Re:%20Your%20message%20on%20my%20portfolio" style="display:inline-block; padding:13px 26px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:15px; font-weight:700; color:#04130e; text-decoration:none; border-radius:999px;">
+                  <td class="btn-cell" align="center" style="border-radius:999px; background-color:#10b981; background-image:linear-gradient(120deg,#34d399,#22d3ee);">
+                    <a class="btn" href="mailto:{{user_email}}?subject=Re:%20Your%20message%20on%20my%20portfolio" style="display:inline-block; padding:13px 26px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:15px; font-weight:700; color:#04130e; text-decoration:none; border-radius:999px;">
                       Reply to {{user_name}} &rarr;
                     </a>
                   </td>
                 </tr>
               </table>
-              <p style="margin:12px 0 0; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:13px; color:#64748b;">
-                Or just hit <strong style="color:#334155;">Reply</strong> - it goes straight to {{user_email}}.
+              <p class="wrap-anywhere" style="margin:12px 0 0; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:13px; line-height:1.6; color:#64748b; word-break:break-word;">
+                Or just hit <strong style="color:#334155;">Reply</strong> - it goes straight to the sender.
               </p>
             </td>
           </tr>
 
           <!-- Details -->
           <tr>
-            <td style="padding:24px 32px 28px;">
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #e2e8f0;">
+            <td class="pad" style="padding:22px 32px 26px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #e2e8f0; table-layout:fixed;">
                 <tr>
-                  <td style="padding-top:16px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:13px; line-height:1.8; color:#64748b;">
+                  <td class="wrap-anywhere" style="padding-top:16px; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:13px; line-height:1.8; color:#64748b; word-break:break-word;">
                     <strong style="color:#334155;">Received:</strong> {{sent_at}}<br />
-                    <strong style="color:#334155;">Page:</strong> <a href="{{page_url}}" style="color:#0891b2; text-decoration:none;">{{page_url}}</a>
+                    <strong style="color:#334155;">Page:</strong> <a href="{{page_url}}" style="color:#0891b2; text-decoration:none; word-break:break-all;">{{page_url}}</a>
                   </td>
                 </tr>
               </table>
@@ -107,12 +134,14 @@
 
           <!-- Footer -->
           <tr>
-            <td style="background-color:#0b0f14; padding:18px 32px; text-align:center; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:12px; line-height:1.6; color:#64748b;">
+            <td class="pad" style="background-color:#0b0f14; padding:18px 32px; text-align:center; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:12px; line-height:1.6; color:#64748b;">
               Made with <span style="color:#ef4444;">&#10084;</span> by Owais &middot; <a href="https://owii-codes.github.io" style="color:#34d399; text-decoration:none;">@owii_codes</a>
             </td>
           </tr>
 
         </table>
+        <!--[if mso]></td></tr></table><![endif]-->
+
       </td>
     </tr>
   </table>
