@@ -245,9 +245,8 @@ const allProjects = [
       "Mobile-first YouTube-style app with a trending feed, category filters and search, powered by the YouTube Data API. Built mobile-first, so it feels like a native app on any phone.",
     metrics: [["9", "categories"], ["v3", "YouTube API"], ["1", "trending feed"]],
     stack: ["React", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "YouTube API"],
-    // Live site currently shows "Couldn't load videos … API quota" (Dec 2026).
-    // Add a screenshot to public/projects/ once the API key is working again.
-    initials: "MT",
+    // Screenshot: Mini Tube searching the owii_codes channel (Dec 2026).
+    image: "/projects/minitube.webp",
     live: "https://owii-tube.lovable.app",
     status: "live",
   },
